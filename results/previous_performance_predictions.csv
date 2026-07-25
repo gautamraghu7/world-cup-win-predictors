@@ -1,0 +1,2358 @@
+Home Team,Away Team,Home Win Chances,Away Win Chances,Draw Chances,Logistic Prediction,Tree Prediction
+Albania,Russia,0.194,0.435,0.371,Away Win,Away Win
+Albania,Russia,0.148,0.474,0.378,Away Win,Away Win
+Albania,Switzerland,0.162,0.479,0.359,Away Win,Away Win
+Albania,Romania,0.168,0.472,0.36,Away Win,Away Win
+Albania,Belarus,0.159,0.474,0.367,Away Win,Away Win
+Albania,Netherlands,0.175,0.459,0.366,Away Win,Away Win
+Albania,Slovenia,0.162,0.499,0.339,Away Win,Away Win
+Albania,Luxembourg,0.171,0.465,0.364,Away Win,Away Win
+Albania,Netherlands,0.24,0.397,0.363,Away Win,Draw/ET
+Albania,Bulgaria,0.222,0.436,0.342,Away Win,Draw/ET
+Albania,Belarus,0.222,0.434,0.345,Away Win,Draw/ET
+Albania,Bulgaria,0.252,0.404,0.344,Away Win,Draw/ET
+Albania,Luxembourg,0.239,0.44,0.321,Away Win,Draw/ET
+Albania,Slovenia,0.326,0.331,0.343,Draw/ET,Draw/ET
+Albania,Romania,0.334,0.354,0.312,Away Win,Draw/ET
+Albania,Belarus,0.243,0.442,0.315,Away Win,Draw/ET
+Albania,France,0.269,0.372,0.359,Away Win,Draw/ET
+Albania,Romania,0.263,0.374,0.363,Away Win,Draw/ET
+Albania,Bosnia and Herzegovina,0.248,0.391,0.362,Away Win,Draw/ET
+Albania,Luxembourg,0.248,0.373,0.379,Draw/ET,Draw/ET
+Albania,France,0.235,0.394,0.371,Away Win,Draw/ET
+Albania,Cyprus,0.208,0.407,0.385,Away Win,Draw/ET
+Albania,Iceland,0.245,0.359,0.396,Draw/ET,Draw/ET
+Albania,Slovenia,0.256,0.362,0.382,Draw/ET,Draw/ET
+Albania,Switzerland,0.267,0.366,0.368,Draw/ET,Draw/ET
+Albania,Switzerland,0.256,0.37,0.374,Draw/ET,Draw/ET
+Albania,Norway,0.242,0.364,0.394,Draw/ET,Draw/ET
+Albania,Slovenia,0.206,0.405,0.389,Away Win,Away Win
+Albania,Iceland,0.22,0.374,0.406,Draw/ET,Draw/ET
+Albania,Cyprus,0.216,0.394,0.389,Away Win,Draw/ET
+Albania,Portugal,0.221,0.374,0.405,Draw/ET,Draw/ET
+Albania,Serbia,0.211,0.391,0.398,Draw/ET,Draw/ET
+Algeria,England,0.165,0.429,0.406,Away Win,Away Win
+Algeria,United States,0.127,0.53,0.343,Away Win,Away Win
+Algeria,Belgium,0.129,0.543,0.328,Away Win,Away Win
+Algeria,South Korea,0.141,0.566,0.294,Away Win,Away Win
+Algeria,Germany,0.176,0.511,0.313,Away Win,Away Win
+Algeria,Austria,0.314,0.325,0.362,Draw/ET,Draw/ET
+Algeria,Jordan,0.304,0.332,0.364,Draw/ET,Draw/ET
+Algeria,Argentina,0.313,0.314,0.373,Draw/ET,Draw/ET
+Andorra,Bulgaria,0.039,0.644,0.317,Away Win,Away Win
+Andorra,England,0.049,0.626,0.324,Away Win,Away Win
+Andorra,Israel,0.039,0.736,0.225,Away Win,Away Win
+Andorra,Croatia,0.042,0.728,0.23,Away Win,Away Win
+Andorra,Estonia,0.039,0.745,0.217,Away Win,Away Win
+Andorra,Russia,0.049,0.71,0.24,Away Win,Away Win
+Andorra,Russia,0.048,0.721,0.231,Away Win,Away Win
+Andorra,Estonia,0.046,0.744,0.209,Away Win,Away Win
+Andorra,England,0.053,0.734,0.213,Away Win,Away Win
+Andorra,Armenia,0.052,0.723,0.224,Away Win,Away Win
+Andorra,Slovakia,0.056,0.718,0.225,Away Win,Away Win
+Andorra,Armenia,0.063,0.694,0.243,Away Win,Away Win
+Andorra,Slovakia,0.059,0.706,0.235,Away Win,Away Win
+Andorra,Russia,0.061,0.696,0.242,Away Win,Away Win
+Andorra,Hungary,0.06,0.683,0.258,Away Win,Away Win
+Andorra,Estonia,0.049,0.698,0.253,Away Win,Away Win
+Andorra,Romania,0.06,0.669,0.272,Away Win,Away Win
+Andorra,Netherlands,0.052,0.683,0.265,Away Win,Away Win
+Andorra,Turkey,0.043,0.708,0.25,Away Win,Away Win
+Andorra,Netherlands,0.038,0.722,0.24,Away Win,Away Win
+Andorra,Romania,0.032,0.743,0.225,Away Win,Away Win
+Andorra,Estonia,0.033,0.753,0.214,Away Win,Away Win
+Andorra,Turkey,0.037,0.749,0.214,Away Win,Away Win
+Andorra,Hungary,0.032,0.775,0.192,Away Win,Away Win
+Andorra,Bosnia and Herzegovina,0.033,0.778,0.188,Away Win,Away Win
+Andorra,Cyprus,0.038,0.775,0.187,Away Win,Away Win
+Andorra,Belgium,0.043,0.761,0.196,Away Win,Away Win
+Andorra,Israel,0.043,0.756,0.201,Away Win,Away Win
+Andorra,Bosnia and Herzegovina,0.044,0.767,0.19,Away Win,Away Win
+Andorra,Wales,0.037,0.796,0.166,Away Win,Away Win
+Angola,Mexico,0.12,0.651,0.228,Away Win,Away Win
+Argentina,Sweden,0.344,0.292,0.364,Draw/ET,Draw/ET
+Argentina,Ivory Coast,0.349,0.264,0.387,Draw/ET,Draw/ET
+Argentina,Mexico,0.387,0.289,0.323,Home Win,Home Win
+Argentina,Netherlands,0.39,0.302,0.308,Home Win,Home Win
+Argentina,Germany,0.362,0.316,0.322,Home Win,Draw/ET
+Argentina,Chile,0.359,0.321,0.32,Home Win,Draw/ET
+Argentina,Bolivia,0.381,0.301,0.318,Home Win,Draw/ET
+Argentina,Venezuela,0.431,0.266,0.304,Home Win,Home Win
+Argentina,Colombia,0.469,0.255,0.276,Home Win,Home Win
+Argentina,Ecuador,0.469,0.236,0.295,Home Win,Home Win
+Argentina,Paraguay,0.475,0.211,0.314,Home Win,Home Win
+Argentina,Uruguay,0.499,0.194,0.307,Home Win,Home Win
+Argentina,Brazil,0.505,0.181,0.314,Home Win,Home Win
+Argentina,Peru,0.462,0.202,0.335,Home Win,Home Win
+Argentina,Chile,0.443,0.22,0.337,Home Win,Home Win
+Argentina,Colombia,0.415,0.234,0.351,Home Win,Home Win
+Argentina,Brazil,0.411,0.246,0.343,Home Win,Home Win
+Argentina,Ecuador,0.365,0.283,0.352,Home Win,Draw/ET
+Argentina,Paraguay,0.365,0.292,0.344,Home Win,Draw/ET
+Argentina,Uruguay,0.363,0.298,0.339,Home Win,Draw/ET
+Argentina,South Korea,0.388,0.286,0.326,Home Win,Home Win
+Argentina,Mexico,0.385,0.273,0.342,Home Win,Draw/ET
+Argentina,Germany,0.391,0.274,0.336,Home Win,Draw/ET
+Argentina,Greece,0.356,0.283,0.36,Draw/ET,Draw/ET
+Argentina,Chile,0.406,0.238,0.356,Home Win,Home Win
+Argentina,Bolivia,0.414,0.237,0.349,Home Win,Home Win
+Argentina,Venezuela,0.44,0.21,0.351,Home Win,Home Win
+Argentina,Colombia,0.455,0.197,0.348,Home Win,Home Win
+Argentina,Ecuador,0.453,0.207,0.339,Home Win,Home Win
+Argentina,Paraguay,0.452,0.196,0.353,Home Win,Home Win
+Argentina,Uruguay,0.488,0.181,0.33,Home Win,Home Win
+Argentina,Peru,0.462,0.206,0.331,Home Win,Home Win
+Argentina,Chile,0.459,0.203,0.338,Home Win,Home Win
+Argentina,Venezuela,0.432,0.234,0.335,Home Win,Home Win
+Argentina,Colombia,0.439,0.218,0.343,Home Win,Home Win
+Argentina,Peru,0.422,0.225,0.353,Home Win,Home Win
+Argentina,Ecuador,0.431,0.221,0.348,Home Win,Home Win
+Argentina,Paraguay,0.444,0.218,0.338,Home Win,Home Win
+Argentina,Uruguay,0.491,0.201,0.309,Home Win,Home Win
+Argentina,Bosnia and Herzegovina,0.485,0.204,0.312,Home Win,Home Win
+Argentina,Belgium,0.514,0.197,0.289,Home Win,Home Win
+Argentina,Switzerland,0.495,0.216,0.289,Home Win,Home Win
+Argentina,Nigeria,0.508,0.187,0.306,Home Win,Home Win
+Argentina,Netherlands,0.514,0.18,0.307,Home Win,Home Win
+Argentina,Germany,0.485,0.189,0.326,Home Win,Home Win
+Argentina,Ecuador,0.429,0.221,0.35,Home Win,Home Win
+Argentina,Brazil,0.419,0.217,0.364,Home Win,Home Win
+Argentina,Paraguay,0.377,0.229,0.394,Draw/ET,Home Win
+Argentina,Colombia,0.386,0.224,0.391,Draw/ET,Home Win
+Argentina,Austria,0.507,0.15,0.343,Home Win,Home Win
+Argentina,Algeria,0.508,0.152,0.34,Home Win,Home Win
+Argentina,Jordan,0.509,0.147,0.345,Home Win,Home Win
+Armenia,Greece,0.173,0.475,0.352,Away Win,Away Win
+Armenia,Belgium,0.168,0.455,0.377,Away Win,Away Win
+Armenia,Finland,0.16,0.458,0.382,Away Win,Away Win
+Armenia,Finland,0.165,0.451,0.384,Away Win,Away Win
+Armenia,Poland,0.167,0.447,0.386,Away Win,Away Win
+Armenia,Portugal,0.164,0.468,0.368,Away Win,Away Win
+Armenia,Serbia,0.157,0.483,0.36,Away Win,Away Win
+Armenia,Kazakhstan,0.153,0.481,0.365,Away Win,Away Win
+Armenia,Poland,0.173,0.457,0.371,Away Win,Away Win
+Armenia,Kazakhstan,0.173,0.484,0.342,Away Win,Away Win
+Armenia,Belgium,0.198,0.464,0.338,Away Win,Away Win
+Armenia,Portugal,0.196,0.457,0.347,Away Win,Away Win
+Armenia,Spain,0.187,0.466,0.346,Away Win,Away Win
+Armenia,Slovakia,0.174,0.482,0.344,Away Win,Away Win
+Armenia,Andorra,0.182,0.473,0.345,Away Win,Away Win
+Armenia,Russia,0.213,0.438,0.349,Away Win,Away Win
+Armenia,Russia,0.209,0.415,0.376,Away Win,Away Win
+Armenia,Andorra,0.171,0.436,0.392,Away Win,Away Win
+Armenia,Slovakia,0.224,0.393,0.384,Away Win,Draw/ET
+Armenia,Italy,0.249,0.363,0.387,Draw/ET,Draw/ET
+Armenia,Malta,0.267,0.333,0.4,Draw/ET,Draw/ET
+Armenia,Bulgaria,0.311,0.29,0.399,Draw/ET,Draw/ET
+Armenia,Malta,0.262,0.335,0.403,Draw/ET,Draw/ET
+Armenia,Denmark,0.307,0.283,0.41,Draw/ET,Draw/ET
+Armenia,Bulgaria,0.328,0.282,0.39,Draw/ET,Draw/ET
+Armenia,Denmark,0.269,0.318,0.413,Draw/ET,Draw/ET
+Armenia,Italy,0.277,0.32,0.404,Draw/ET,Draw/ET
+Armenia,Portugal,0.278,0.347,0.375,Draw/ET,Draw/ET
+Australia,Brazil,0.313,0.213,0.474,Draw/ET,Draw/ET
+Australia,Croatia,0.24,0.334,0.426,Draw/ET,Draw/ET
+Australia,Italy,0.253,0.337,0.41,Draw/ET,Draw/ET
+Australia,Serbia,0.242,0.362,0.396,Draw/ET,Draw/ET
+Australia,Germany,0.268,0.356,0.376,Draw/ET,Draw/ET
+Australia,Ghana,0.239,0.395,0.366,Away Win,Draw/ET
+Australia,Netherlands,0.257,0.393,0.35,Away Win,Draw/ET
+Australia,Spain,0.222,0.459,0.319,Away Win,Draw/ET
+Australia,Chile,0.214,0.478,0.308,Away Win,Draw/ET
+Australia,Paraguay,0.231,0.466,0.303,Away Win,Draw/ET
+Austria,Belarus,0.126,0.469,0.405,Away Win,Away Win
+Austria,Netherlands,0.236,0.39,0.374,Away Win,Draw/ET
+Austria,England,0.2,0.421,0.379,Away Win,Away Win
+Austria,Croatia,0.182,0.46,0.358,Away Win,Away Win
+Austria,Poland,0.173,0.437,0.39,Away Win,Away Win
+Austria,Germany,0.179,0.437,0.383,Away Win,Away Win
+Austria,France,0.168,0.466,0.365,Away Win,Away Win
+Austria,France,0.168,0.496,0.336,Away Win,Away Win
+Austria,Belgium,0.141,0.523,0.336,Away Win,Away Win
+Austria,Germany,0.157,0.492,0.35,Away Win,Away Win
+Austria,Turkey,0.15,0.496,0.354,Away Win,Away Win
+Austria,Turkey,0.159,0.497,0.344,Away Win,Away Win
+Austria,Germany,0.158,0.497,0.345,Away Win,Away Win
+Austria,Azerbaijan,0.152,0.502,0.346,Away Win,Away Win
+Austria,Kazakhstan,0.188,0.437,0.375,Away Win,Away Win
+Austria,Germany,0.229,0.384,0.386,Draw/ET,Draw/ET
+Austria,Kazakhstan,0.196,0.421,0.382,Away Win,Away Win
+Austria,Kazakhstan,0.255,0.346,0.399,Draw/ET,Draw/ET
+Austria,Sweden,0.286,0.312,0.402,Draw/ET,Draw/ET
+Austria,Germany,0.28,0.308,0.412,Draw/ET,Draw/ET
+Austria,Sweden,0.284,0.304,0.412,Draw/ET,Draw/ET
+Austria,Sweden,0.249,0.347,0.404,Draw/ET,Draw/ET
+Austria,Jordan,0.281,0.382,0.338,Away Win,Draw/ET
+Austria,Argentina,0.266,0.413,0.321,Away Win,Draw/ET
+Austria,Algeria,0.255,0.422,0.323,Away Win,Draw/ET
+Azerbaijan,Wales,0.046,0.617,0.337,Away Win,Away Win
+Azerbaijan,Finland,0.09,0.531,0.379,Away Win,Away Win
+Azerbaijan,Kazakhstan,0.093,0.522,0.385,Away Win,Away Win
+Azerbaijan,Portugal,0.134,0.475,0.391,Away Win,Away Win
+Azerbaijan,Belgium,0.117,0.494,0.389,Away Win,Away Win
+Azerbaijan,Finland,0.117,0.505,0.378,Away Win,Away Win
+Azerbaijan,Poland,0.124,0.488,0.387,Away Win,Away Win
+Azerbaijan,Portugal,0.139,0.489,0.372,Away Win,Away Win
+Azerbaijan,Serbia,0.126,0.544,0.33,Away Win,Away Win
+Azerbaijan,Belgium,0.124,0.557,0.319,Away Win,Away Win
+Azerbaijan,Poland,0.109,0.58,0.311,Away Win,Away Win
+Azerbaijan,Kazakhstan,0.115,0.594,0.291,Away Win,Away Win
+Azerbaijan,Finland,0.137,0.555,0.307,Away Win,Away Win
+Azerbaijan,Wales,0.134,0.597,0.27,Away Win,Away Win
+Azerbaijan,Germany,0.141,0.592,0.267,Away Win,Away Win
+Azerbaijan,Germany,0.131,0.594,0.275,Away Win,Away Win
+Azerbaijan,Belgium,0.123,0.602,0.275,Away Win,Away Win
+Azerbaijan,Kazakhstan,0.129,0.607,0.263,Away Win,Away Win
+Azerbaijan,Austria,0.165,0.552,0.283,Away Win,Away Win
+Azerbaijan,Belgium,0.15,0.583,0.268,Away Win,Away Win
+Azerbaijan,Kazakhstan,0.156,0.571,0.274,Away Win,Away Win
+Azerbaijan,Turkey,0.182,0.532,0.285,Away Win,Away Win
+Azerbaijan,Israel,0.208,0.517,0.275,Away Win,Away Win
+Azerbaijan,Portugal,0.238,0.475,0.287,Away Win,Draw/ET
+Azerbaijan,Russia,0.205,0.537,0.258,Away Win,Away Win
+Azerbaijan,Portugal,0.163,0.595,0.242,Away Win,Away Win
+Azerbaijan,Luxembourg,0.146,0.629,0.225,Away Win,Away Win
+Azerbaijan,Russia,0.174,0.577,0.249,Away Win,Away Win
+Azerbaijan,Luxembourg,0.142,0.626,0.233,Away Win,Away Win
+Azerbaijan,Israel,0.18,0.546,0.274,Away Win,Away Win
+Azerbaijan,Norway,0.183,0.562,0.255,Away Win,Away Win
+Azerbaijan,Croatia,0.211,0.493,0.295,Away Win,Away Win
+Azerbaijan,Malta,0.209,0.497,0.295,Away Win,Away Win
+Azerbaijan,Croatia,0.264,0.423,0.312,Away Win,Draw/ET
+Azerbaijan,Italy,0.222,0.471,0.307,Away Win,Draw/ET
+Azerbaijan,Norway,0.218,0.458,0.324,Away Win,Draw/ET
+Azerbaijan,Malta,0.186,0.505,0.309,Away Win,Away Win
+Azerbaijan,Bulgaria,0.213,0.461,0.326,Away Win,Away Win
+Belarus,Netherlands,0.24,0.358,0.402,Draw/ET,Draw/ET
+Belarus,Scotland,0.16,0.433,0.407,Away Win,Away Win
+Belarus,Albania,0.21,0.398,0.392,Away Win,Draw/ET
+Belarus,Slovenia,0.243,0.377,0.38,Draw/ET,Draw/ET
+Belarus,Netherlands,0.257,0.362,0.381,Draw/ET,Draw/ET
+Belarus,Romania,0.222,0.389,0.389,Away Win,Draw/ET
+Belarus,Bulgaria,0.211,0.4,0.389,Away Win,Draw/ET
+Belarus,Romania,0.199,0.41,0.391,Away Win,Away Win
+Belarus,Luxembourg,0.196,0.417,0.387,Away Win,Away Win
+Belarus,Netherlands,0.224,0.382,0.395,Draw/ET,Draw/ET
+Belarus,Luxembourg,0.188,0.421,0.391,Away Win,Away Win
+Belarus,Bulgaria,0.219,0.389,0.392,Draw/ET,Draw/ET
+Belarus,Slovenia,0.236,0.399,0.366,Away Win,Draw/ET
+Belarus,Albania,0.254,0.375,0.371,Away Win,Draw/ET
+Belarus,England,0.281,0.372,0.347,Away Win,Draw/ET
+Belarus,France,0.288,0.372,0.341,Away Win,Draw/ET
+Belarus,Luxembourg,0.24,0.438,0.322,Away Win,Draw/ET
+Belarus,France,0.324,0.348,0.328,Away Win,Draw/ET
+Belarus,Luxembourg,0.268,0.395,0.337,Away Win,Draw/ET
+Belarus,Bosnia and Herzegovina,0.345,0.322,0.333,Home Win,Draw/ET
+Belarus,Albania,0.344,0.316,0.34,Home Win,Draw/ET
+Belarus,Bosnia and Herzegovina,0.355,0.309,0.336,Home Win,Draw/ET
+Belarus,Romania,0.392,0.287,0.321,Home Win,Home Win
+Belarus,Spain,0.399,0.271,0.33,Home Win,Home Win
+Belarus,Georgia,0.293,0.363,0.344,Away Win,Draw/ET
+Belarus,Georgia,0.32,0.355,0.325,Away Win,Draw/ET
+Belarus,France,0.273,0.376,0.351,Away Win,Draw/ET
+Belarus,Finland,0.255,0.411,0.334,Away Win,Draw/ET
+Belarus,France,0.23,0.414,0.356,Away Win,Draw/ET
+Belarus,Finland,0.214,0.44,0.346,Away Win,Draw/ET
+Belarus,Spain,0.208,0.435,0.357,Away Win,Draw/ET
+Belgium,Andorra,0.324,0.315,0.361,Draw/ET,Draw/ET
+Belgium,Estonia,0.592,0.149,0.259,Home Win,Home Win
+Belgium,Japan,0.608,0.142,0.25,Home Win,Home Win
+Belgium,Tunisia,0.539,0.177,0.284,Home Win,Home Win
+Belgium,Brazil,0.526,0.185,0.29,Home Win,Home Win
+Belgium,Croatia,0.458,0.22,0.322,Home Win,Home Win
+Belgium,Estonia,0.439,0.236,0.325,Home Win,Home Win
+Belgium,Croatia,0.482,0.213,0.306,Home Win,Home Win
+Belgium,Kazakhstan,0.392,0.265,0.343,Home Win,Home Win
+Belgium,Azerbaijan,0.382,0.269,0.349,Home Win,Home Win
+Belgium,Poland,0.419,0.244,0.337,Home Win,Home Win
+Belgium,Armenia,0.38,0.267,0.353,Home Win,Draw/ET
+Belgium,Portugal,0.438,0.234,0.328,Home Win,Home Win
+Belgium,Serbia,0.409,0.251,0.34,Home Win,Home Win
+Belgium,Finland,0.36,0.292,0.348,Home Win,Draw/ET
+Belgium,Armenia,0.367,0.296,0.337,Home Win,Draw/ET
+Belgium,Portugal,0.36,0.315,0.325,Home Win,Draw/ET
+Belgium,Finland,0.294,0.409,0.297,Away Win,Draw/ET
+Belgium,Kazakhstan,0.302,0.42,0.278,Away Win,Draw/ET
+Belgium,Poland,0.3,0.425,0.275,Away Win,Draw/ET
+Belgium,Azerbaijan,0.311,0.408,0.281,Away Win,Draw/ET
+Belgium,Spain,0.346,0.362,0.291,Away Win,Draw/ET
+Belgium,Spain,0.315,0.389,0.295,Away Win,Draw/ET
+Belgium,Germany,0.241,0.441,0.318,Away Win,Draw/ET
+Belgium,Turkey,0.226,0.406,0.368,Away Win,Draw/ET
+Belgium,Azerbaijan,0.216,0.407,0.377,Away Win,Draw/ET
+Belgium,Turkey,0.207,0.393,0.4,Draw/ET,Away Win
+Belgium,Kazakhstan,0.208,0.39,0.402,Draw/ET,Away Win
+Belgium,Austria,0.211,0.392,0.397,Draw/ET,Away Win
+Belgium,Azerbaijan,0.242,0.372,0.386,Draw/ET,Draw/ET
+Belgium,Germany,0.302,0.309,0.389,Draw/ET,Draw/ET
+Belgium,Croatia,0.299,0.304,0.396,Draw/ET,Draw/ET
+Belgium,Scotland,0.299,0.292,0.409,Draw/ET,Draw/ET
+Belgium,Wales,0.282,0.311,0.408,Draw/ET,Draw/ET
+Belgium,Serbia,0.298,0.289,0.413,Draw/ET,Draw/ET
+Belgium,Serbia,0.277,0.319,0.405,Draw/ET,Draw/ET
+Belgium,Wales,0.282,0.312,0.406,Draw/ET,Draw/ET
+Belgium,Scotland,0.285,0.298,0.417,Draw/ET,Draw/ET
+Belgium,Croatia,0.351,0.253,0.396,Draw/ET,Draw/ET
+Belgium,Algeria,0.373,0.251,0.375,Draw/ET,Draw/ET
+Belgium,United States,0.394,0.228,0.377,Home Win,Home Win
+Belgium,Bosnia and Herzegovina,0.391,0.209,0.4,Draw/ET,Home Win
+Belgium,South Korea,0.395,0.19,0.414,Draw/ET,Home Win
+Belgium,Argentina,0.408,0.179,0.413,Draw/ET,Home Win
+Belgium,Cyprus,0.379,0.219,0.402,Draw/ET,Draw/ET
+Belgium,Bosnia and Herzegovina,0.417,0.201,0.383,Home Win,Home Win
+Belgium,Israel,0.432,0.185,0.384,Home Win,Home Win
+Belgium,Israel,0.439,0.182,0.378,Home Win,Home Win
+Belgium,Wales,0.472,0.197,0.332,Home Win,Home Win
+Belgium,Cyprus,0.47,0.189,0.341,Home Win,Home Win
+Belgium,Andorra,0.486,0.162,0.351,Home Win,Home Win
+Belgium,Egypt,0.567,0.163,0.27,Home Win,Home Win
+Belgium,New Zealand,0.507,0.206,0.287,Home Win,Home Win
+Bolivia,Uruguay,0.175,0.357,0.468,Draw/ET,Away Win
+Bolivia,Argentina,0.163,0.404,0.433,Draw/ET,Away Win
+Bolivia,Colombia,0.132,0.474,0.394,Away Win,Away Win
+Bolivia,Uruguay,0.142,0.444,0.414,Away Win,Away Win
+Bolivia,Argentina,0.136,0.482,0.381,Away Win,Away Win
+Bolivia,Venezuela,0.132,0.512,0.355,Away Win,Away Win
+Bolivia,Chile,0.144,0.498,0.358,Away Win,Away Win
+Bolivia,Paraguay,0.135,0.516,0.349,Away Win,Away Win
+Bolivia,Peru,0.14,0.52,0.34,Away Win,Away Win
+Bolivia,Uruguay,0.158,0.494,0.348,Away Win,Away Win
+Bolivia,Venezuela,0.15,0.525,0.325,Away Win,Away Win
+Bolivia,Ecuador,0.168,0.478,0.354,Away Win,Away Win
+Bolivia,Colombia,0.177,0.427,0.396,Away Win,Away Win
+Bolivia,Chile,0.163,0.454,0.384,Away Win,Away Win
+Bolivia,Paraguay,0.17,0.465,0.365,Away Win,Away Win
+Bolivia,Peru,0.171,0.461,0.368,Away Win,Away Win
+Bolivia,Uruguay,0.18,0.455,0.365,Away Win,Away Win
+Bolivia,Venezuela,0.179,0.434,0.387,Away Win,Away Win
+Bolivia,Ecuador,0.184,0.428,0.388,Away Win,Away Win
+Bolivia,Paraguay,0.182,0.473,0.345,Away Win,Away Win
+Bosnia and Herzegovina,Norway,0.161,0.436,0.403,Away Win,Away Win
+Bosnia and Herzegovina,Greece,0.2,0.416,0.384,Away Win,Away Win
+Bosnia and Herzegovina,Malta,0.18,0.424,0.396,Away Win,Away Win
+Bosnia and Herzegovina,Turkey,0.261,0.376,0.363,Away Win,Draw/ET
+Bosnia and Herzegovina,Malta,0.251,0.396,0.353,Away Win,Draw/ET
+Bosnia and Herzegovina,Norway,0.288,0.344,0.368,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Norway,0.263,0.354,0.383,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Hungary,0.269,0.375,0.356,Away Win,Draw/ET
+Bosnia and Herzegovina,Greece,0.27,0.374,0.356,Away Win,Draw/ET
+Bosnia and Herzegovina,Turkey,0.274,0.392,0.334,Away Win,Draw/ET
+Bosnia and Herzegovina,Spain,0.225,0.433,0.342,Away Win,Draw/ET
+Bosnia and Herzegovina,Spain,0.207,0.468,0.326,Away Win,Away Win
+Bosnia and Herzegovina,France,0.154,0.532,0.314,Away Win,Away Win
+Bosnia and Herzegovina,Romania,0.161,0.55,0.289,Away Win,Away Win
+Bosnia and Herzegovina,Albania,0.177,0.498,0.325,Away Win,Away Win
+Bosnia and Herzegovina,Belarus,0.197,0.465,0.337,Away Win,Away Win
+Bosnia and Herzegovina,Luxembourg,0.223,0.411,0.366,Away Win,Draw/ET
+Bosnia and Herzegovina,Portugal,0.294,0.334,0.372,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Romania,0.312,0.306,0.381,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Belarus,0.352,0.28,0.367,Draw/ET,Draw/ET
+Bosnia and Herzegovina,France,0.379,0.264,0.357,Home Win,Draw/ET
+Bosnia and Herzegovina,Portugal,0.368,0.276,0.356,Home Win,Draw/ET
+Bosnia and Herzegovina,Latvia,0.326,0.323,0.351,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Lithuania,0.346,0.317,0.336,Home Win,Draw/ET
+Bosnia and Herzegovina,Liechtenstein,0.318,0.354,0.328,Away Win,Draw/ET
+Bosnia and Herzegovina,Greece,0.403,0.293,0.304,Home Win,Draw/ET
+Bosnia and Herzegovina,Greece,0.409,0.29,0.301,Home Win,Draw/ET
+Bosnia and Herzegovina,Slovakia,0.402,0.276,0.322,Home Win,Draw/ET
+Bosnia and Herzegovina,Liechtenstein,0.429,0.26,0.311,Home Win,Home Win
+Bosnia and Herzegovina,Latvia,0.508,0.179,0.313,Home Win,Home Win
+Bosnia and Herzegovina,Slovakia,0.504,0.159,0.337,Home Win,Home Win
+Bosnia and Herzegovina,Lithuania,0.483,0.161,0.357,Home Win,Home Win
+Bosnia and Herzegovina,Cyprus,0.439,0.16,0.401,Home Win,Home Win
+Bosnia and Herzegovina,Belgium,0.457,0.135,0.408,Home Win,Home Win
+Bosnia and Herzegovina,Argentina,0.443,0.15,0.407,Home Win,Home Win
+Bosnia and Herzegovina,Nigeria,0.394,0.166,0.44,Draw/ET,Home Win
+Bosnia and Herzegovina,Israel,0.35,0.22,0.43,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Andorra,0.34,0.249,0.411,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Wales,0.39,0.201,0.409,Draw/ET,Home Win
+Bosnia and Herzegovina,Andorra,0.372,0.234,0.394,Draw/ET,Draw/ET
+Bosnia and Herzegovina,Belgium,0.427,0.213,0.36,Home Win,Home Win
+Bosnia and Herzegovina,Cyprus,0.424,0.212,0.364,Home Win,Home Win
+Bosnia and Herzegovina,Qatar,0.364,0.281,0.355,Home Win,Draw/ET
+Bosnia and Herzegovina,Canada,0.381,0.281,0.339,Home Win,Draw/ET
+Bosnia and Herzegovina,Switzerland,0.39,0.265,0.346,Home Win,Draw/ET
+Brazil,England,0.402,0.16,0.438,Draw/ET,Home Win
+Brazil,Belgium,0.41,0.208,0.383,Home Win,Home Win
+Brazil,Turkey,0.438,0.217,0.344,Home Win,Home Win
+Brazil,Germany,0.435,0.203,0.362,Home Win,Home Win
+Brazil,Croatia,0.446,0.206,0.348,Home Win,Home Win
+Brazil,Australia,0.439,0.201,0.36,Home Win,Home Win
+Brazil,Ghana,0.447,0.2,0.353,Home Win,Home Win
+Brazil,France,0.496,0.196,0.309,Home Win,Home Win
+Brazil,Japan,0.487,0.199,0.314,Home Win,Home Win
+Brazil,Ecuador,0.487,0.179,0.335,Home Win,Home Win
+Brazil,Uruguay,0.522,0.173,0.305,Home Win,Home Win
+Brazil,Colombia,0.533,0.18,0.287,Home Win,Home Win
+Brazil,Peru,0.55,0.183,0.267,Home Win,Home Win
+Brazil,Argentina,0.567,0.17,0.263,Home Win,Home Win
+Brazil,Colombia,0.516,0.189,0.295,Home Win,Home Win
+Brazil,Paraguay,0.548,0.17,0.283,Home Win,Home Win
+Brazil,Chile,0.547,0.188,0.266,Home Win,Home Win
+Brazil,Venezuela,0.533,0.196,0.272,Home Win,Home Win
+Brazil,Paraguay,0.55,0.175,0.275,Home Win,Home Win
+Brazil,Ecuador,0.553,0.162,0.286,Home Win,Home Win
+Brazil,Uruguay,0.557,0.178,0.265,Home Win,Home Win
+Brazil,Argentina,0.59,0.169,0.241,Home Win,Home Win
+Brazil,Ivory Coast,0.582,0.184,0.234,Home Win,Home Win
+Brazil,Portugal,0.6,0.172,0.228,Home Win,Home Win
+Brazil,Netherlands,0.582,0.174,0.244,Home Win,Home Win
+Brazil,Croatia,0.524,0.203,0.272,Home Win,Home Win
+Brazil,Mexico,0.515,0.215,0.27,Home Win,Home Win
+Brazil,Chile,0.484,0.211,0.305,Home Win,Home Win
+Brazil,Colombia,0.441,0.21,0.349,Home Win,Home Win
+Brazil,Germany,0.416,0.214,0.37,Home Win,Home Win
+Brazil,Netherlands,0.351,0.243,0.406,Draw/ET,Draw/ET
+Brazil,Cameroon,0.326,0.262,0.412,Draw/ET,Draw/ET
+Brazil,Venezuela,0.379,0.218,0.403,Draw/ET,Home Win
+Brazil,Peru,0.391,0.212,0.397,Draw/ET,Home Win
+Brazil,Chile,0.405,0.212,0.383,Home Win,Home Win
+Brazil,Argentina,0.398,0.236,0.366,Home Win,Home Win
+Brazil,Morocco,0.543,0.115,0.342,Home Win,Home Win
+Brazil,Haiti,0.528,0.131,0.341,Home Win,Home Win
+Brazil,Scotland,0.531,0.124,0.345,Home Win,Home Win
+Bulgaria,Andorra,0.226,0.436,0.338,Away Win,Away Win
+Bulgaria,Denmark,0.485,0.228,0.286,Home Win,Home Win
+Bulgaria,Sweden,0.381,0.337,0.282,Home Win,Draw/ET
+Bulgaria,Italy,0.319,0.383,0.298,Away Win,Draw/ET
+Bulgaria,Slovenia,0.292,0.417,0.291,Away Win,Draw/ET
+Bulgaria,Netherlands,0.316,0.392,0.292,Away Win,Draw/ET
+Bulgaria,Romania,0.291,0.405,0.304,Away Win,Draw/ET
+Bulgaria,Luxembourg,0.293,0.402,0.306,Away Win,Draw/ET
+Bulgaria,Albania,0.304,0.386,0.311,Away Win,Draw/ET
+Bulgaria,Belarus,0.339,0.308,0.353,Draw/ET,Draw/ET
+Bulgaria,Luxembourg,0.387,0.253,0.359,Home Win,Draw/ET
+Bulgaria,Romania,0.475,0.174,0.35,Home Win,Home Win
+Bulgaria,Belarus,0.438,0.187,0.375,Home Win,Home Win
+Bulgaria,Netherlands,0.495,0.161,0.344,Home Win,Home Win
+Bulgaria,Albania,0.476,0.162,0.362,Home Win,Home Win
+Bulgaria,Slovenia,0.426,0.192,0.383,Home Win,Home Win
+Bulgaria,Italy,0.432,0.205,0.364,Home Win,Home Win
+Bulgaria,England,0.39,0.245,0.365,Home Win,Draw/ET
+Bulgaria,Wales,0.294,0.328,0.378,Draw/ET,Draw/ET
+Bulgaria,Switzerland,0.32,0.297,0.383,Draw/ET,Draw/ET
+Bulgaria,England,0.285,0.308,0.407,Draw/ET,Draw/ET
+Bulgaria,Wales,0.285,0.32,0.394,Draw/ET,Draw/ET
+Bulgaria,Montenegro,0.277,0.316,0.407,Draw/ET,Draw/ET
+Bulgaria,Switzerland,0.26,0.341,0.398,Draw/ET,Draw/ET
+Bulgaria,Italy,0.272,0.333,0.395,Draw/ET,Draw/ET
+Bulgaria,Armenia,0.274,0.319,0.407,Draw/ET,Draw/ET
+Bulgaria,Denmark,0.272,0.335,0.393,Draw/ET,Draw/ET
+Bulgaria,Malta,0.268,0.354,0.378,Draw/ET,Draw/ET
+Bulgaria,Denmark,0.341,0.283,0.376,Draw/ET,Draw/ET
+Bulgaria,Italy,0.326,0.311,0.363,Draw/ET,Draw/ET
+Bulgaria,Malta,0.299,0.327,0.374,Draw/ET,Draw/ET
+Bulgaria,Armenia,0.343,0.286,0.371,Draw/ET,Draw/ET
+Bulgaria,Italy,0.389,0.279,0.332,Home Win,Draw/ET
+Bulgaria,Norway,0.356,0.315,0.329,Home Win,Draw/ET
+Bulgaria,Azerbaijan,0.358,0.315,0.326,Home Win,Draw/ET
+Bulgaria,Malta,0.326,0.351,0.323,Away Win,Draw/ET
+Bulgaria,Italy,0.363,0.312,0.325,Home Win,Draw/ET
+Bulgaria,Croatia,0.364,0.33,0.306,Home Win,Draw/ET
+Cameroon,Netherlands,0.234,0.295,0.471,Draw/ET,Draw/ET
+Cameroon,Japan,0.156,0.448,0.396,Away Win,Away Win
+Cameroon,Croatia,0.175,0.412,0.412,Away Win,Away Win
+Cameroon,Brazil,0.167,0.446,0.388,Away Win,Away Win
+Cameroon,Mexico,0.145,0.508,0.347,Away Win,Away Win
+Canada,Bosnia and Herzegovina,0.34,0.272,0.388,Draw/ET,Draw/ET
+Canada,Qatar,0.324,0.294,0.382,Draw/ET,Draw/ET
+Canada,Switzerland,0.326,0.267,0.407,Draw/ET,Draw/ET
+Chile,Paraguay,0.414,0.255,0.331,Home Win,Home Win
+Chile,Argentina,0.325,0.271,0.405,Draw/ET,Draw/ET
+Chile,Uruguay,0.263,0.332,0.405,Draw/ET,Draw/ET
+Chile,Brazil,0.276,0.347,0.378,Draw/ET,Draw/ET
+Chile,Colombia,0.241,0.378,0.381,Draw/ET,Draw/ET
+Chile,Argentina,0.27,0.353,0.377,Draw/ET,Draw/ET
+Chile,Venezuela,0.263,0.353,0.385,Draw/ET,Draw/ET
+Chile,Ecuador,0.263,0.356,0.381,Draw/ET,Draw/ET
+Chile,Peru,0.281,0.372,0.347,Away Win,Draw/ET
+Chile,Paraguay,0.335,0.32,0.346,Draw/ET,Draw/ET
+Chile,Argentina,0.349,0.283,0.368,Draw/ET,Draw/ET
+Chile,Uruguay,0.364,0.27,0.365,Draw/ET,Draw/ET
+Chile,Colombia,0.338,0.306,0.356,Draw/ET,Draw/ET
+Chile,Argentina,0.359,0.32,0.321,Home Win,Draw/ET
+Chile,Bolivia,0.334,0.338,0.328,Away Win,Draw/ET
+Chile,Venezuela,0.363,0.306,0.331,Home Win,Draw/ET
+Chile,Ecuador,0.355,0.316,0.329,Home Win,Draw/ET
+Chile,Uruguay,0.346,0.361,0.293,Away Win,Draw/ET
+Chile,Bolivia,0.366,0.347,0.286,Home Win,Draw/ET
+Chile,Venezuela,0.407,0.295,0.297,Home Win,Home Win
+Chile,Ecuador,0.426,0.252,0.322,Home Win,Home Win
+Chile,Peru,0.44,0.239,0.322,Home Win,Home Win
+Chile,Paraguay,0.415,0.252,0.334,Home Win,Home Win
+Chile,Colombia,0.414,0.255,0.33,Home Win,Home Win
+Chile,Australia,0.407,0.25,0.343,Home Win,Draw/ET
+Chile,Spain,0.447,0.227,0.326,Home Win,Home Win
+Chile,Brazil,0.429,0.259,0.312,Home Win,Home Win
+Chile,Netherlands,0.399,0.307,0.294,Home Win,Draw/ET
+Chile,Brazil,0.384,0.333,0.283,Home Win,Draw/ET
+Chile,Colombia,0.374,0.337,0.289,Home Win,Draw/ET
+Chile,Peru,0.359,0.351,0.29,Home Win,Draw/ET
+Chile,Uruguay,0.388,0.325,0.286,Home Win,Draw/ET
+Colombia,Venezuela,0.15,0.408,0.442,Draw/ET,Away Win
+Colombia,Argentina,0.249,0.302,0.449,Draw/ET,Draw/ET
+Colombia,Bolivia,0.231,0.363,0.406,Draw/ET,Draw/ET
+Colombia,Uruguay,0.286,0.339,0.375,Draw/ET,Draw/ET
+Colombia,Paraguay,0.276,0.333,0.391,Draw/ET,Draw/ET
+Colombia,Peru,0.269,0.332,0.399,Draw/ET,Draw/ET
+Colombia,Ecuador,0.285,0.321,0.394,Draw/ET,Draw/ET
+Colombia,Chile,0.315,0.308,0.377,Draw/ET,Draw/ET
+Colombia,Brazil,0.29,0.345,0.365,Draw/ET,Draw/ET
+Colombia,Ecuador,0.275,0.349,0.375,Draw/ET,Draw/ET
+Colombia,Argentina,0.261,0.347,0.392,Draw/ET,Draw/ET
+Colombia,Uruguay,0.258,0.353,0.39,Draw/ET,Draw/ET
+Colombia,Venezuela,0.262,0.36,0.378,Draw/ET,Draw/ET
+Colombia,Argentina,0.258,0.36,0.381,Draw/ET,Draw/ET
+Colombia,Bolivia,0.235,0.382,0.383,Draw/ET,Draw/ET
+Colombia,Uruguay,0.271,0.36,0.369,Draw/ET,Draw/ET
+Colombia,Paraguay,0.293,0.329,0.378,Draw/ET,Draw/ET
+Colombia,Peru,0.287,0.341,0.372,Draw/ET,Draw/ET
+Colombia,Ecuador,0.307,0.335,0.359,Draw/ET,Draw/ET
+Colombia,Chile,0.315,0.337,0.348,Draw/ET,Draw/ET
+Colombia,Bolivia,0.305,0.33,0.365,Draw/ET,Draw/ET
+Colombia,Peru,0.366,0.278,0.356,Home Win,Draw/ET
+Colombia,Ecuador,0.366,0.278,0.356,Home Win,Draw/ET
+Colombia,Chile,0.389,0.26,0.352,Home Win,Draw/ET
+Colombia,Venezuela,0.388,0.258,0.353,Home Win,Draw/ET
+Colombia,Argentina,0.397,0.251,0.352,Home Win,Draw/ET
+Colombia,Uruguay,0.382,0.251,0.367,Home Win,Draw/ET
+Colombia,Paraguay,0.382,0.269,0.348,Home Win,Draw/ET
+Colombia,Ivory Coast,0.368,0.288,0.345,Home Win,Draw/ET
+Colombia,Uruguay,0.377,0.28,0.343,Home Win,Draw/ET
+Colombia,Japan,0.389,0.294,0.317,Home Win,Draw/ET
+Colombia,Brazil,0.426,0.289,0.285,Home Win,Home Win
+Colombia,Peru,0.407,0.305,0.288,Home Win,Draw/ET
+Colombia,Argentina,0.444,0.279,0.276,Home Win,Home Win
+Colombia,Uruguay,0.442,0.277,0.28,Home Win,Home Win
+Colombia,Chile,0.415,0.289,0.296,Home Win,Home Win
+Colombia,Portugal,0.359,0.292,0.35,Home Win,Draw/ET
+Colombia,Uzbekistan,0.332,0.288,0.379,Draw/ET,Draw/ET
+Croatia,Bulgaria,0.337,0.288,0.375,Draw/ET,Draw/ET
+Croatia,Italy,0.372,0.259,0.368,Home Win,Home Win
+Croatia,Ecuador,0.327,0.302,0.371,Draw/ET,Draw/ET
+Croatia,Belgium,0.339,0.291,0.37,Draw/ET,Draw/ET
+Croatia,Slovenia,0.348,0.302,0.35,Draw/ET,Draw/ET
+Croatia,Estonia,0.356,0.296,0.348,Home Win,Draw/ET
+Croatia,Belgium,0.39,0.272,0.338,Home Win,Home Win
+Croatia,Slovenia,0.385,0.278,0.337,Home Win,Draw/ET
+Croatia,France,0.385,0.282,0.333,Home Win,Draw/ET
+Croatia,England,0.375,0.299,0.325,Home Win,Draw/ET
+Croatia,Switzerland,0.354,0.324,0.323,Home Win,Draw/ET
+Croatia,England,0.35,0.306,0.344,Home Win,Draw/ET
+Croatia,Australia,0.329,0.313,0.359,Draw/ET,Draw/ET
+Croatia,Russia,0.298,0.343,0.36,Draw/ET,Draw/ET
+Croatia,Israel,0.307,0.334,0.359,Draw/ET,Draw/ET
+Croatia,Brazil,0.309,0.334,0.357,Draw/ET,Draw/ET
+Croatia,Japan,0.314,0.331,0.355,Draw/ET,Draw/ET
+Croatia,Russia,0.328,0.308,0.364,Draw/ET,Draw/ET
+Croatia,Estonia,0.325,0.305,0.37,Draw/ET,Draw/ET
+Croatia,Israel,0.382,0.261,0.357,Home Win,Draw/ET
+Croatia,Estonia,0.389,0.251,0.36,Home Win,Home Win
+Croatia,Andorra,0.429,0.228,0.343,Home Win,Home Win
+Croatia,England,0.498,0.179,0.322,Home Win,Home Win
+Croatia,Germany,0.507,0.164,0.329,Home Win,Home Win
+Croatia,Turkey,0.497,0.168,0.335,Home Win,Home Win
+Croatia,England,0.499,0.172,0.329,Home Win,Home Win
+Croatia,Austria,0.434,0.222,0.344,Home Win,Home Win
+Croatia,Poland,0.456,0.222,0.322,Home Win,Home Win
+Croatia,England,0.425,0.248,0.328,Home Win,Home Win
+Croatia,Georgia,0.322,0.321,0.357,Draw/ET,Draw/ET
+Croatia,Israel,0.36,0.283,0.357,Home Win,Draw/ET
+Croatia,Latvia,0.395,0.273,0.332,Home Win,Home Win
+Croatia,Turkey,0.432,0.244,0.325,Home Win,Home Win
+Croatia,Georgia,0.457,0.207,0.336,Home Win,Home Win
+Croatia,Malta,0.454,0.188,0.358,Home Win,Home Win
+Croatia,Greece,0.508,0.152,0.34,Home Win,Home Win
+Croatia,Turkey,0.541,0.141,0.318,Home Win,Home Win
+Croatia,Spain,0.526,0.152,0.321,Home Win,Home Win
+Croatia,Wales,0.474,0.185,0.342,Home Win,Home Win
+Croatia,Italy,0.453,0.179,0.368,Home Win,Home Win
+Croatia,Belgium,0.45,0.201,0.349,Home Win,Home Win
+Croatia,Serbia,0.436,0.222,0.343,Home Win,Home Win
+Croatia,Scotland,0.382,0.263,0.356,Home Win,Draw/ET
+Croatia,Belgium,0.38,0.248,0.372,Home Win,Draw/ET
+Croatia,Iceland,0.36,0.259,0.381,Draw/ET,Draw/ET
+Croatia,Wales,0.414,0.199,0.387,Home Win,Home Win
+Croatia,Serbia,0.426,0.214,0.36,Home Win,Home Win
+Croatia,Scotland,0.445,0.211,0.344,Home Win,Home Win
+Croatia,Iceland,0.437,0.205,0.358,Home Win,Home Win
+Croatia,Azerbaijan,0.445,0.183,0.373,Home Win,Home Win
+Croatia,Mexico,0.482,0.17,0.348,Home Win,Home Win
+Croatia,Brazil,0.476,0.181,0.343,Home Win,Home Win
+Croatia,Cameroon,0.417,0.235,0.348,Home Win,Home Win
+Croatia,Norway,0.422,0.239,0.339,Home Win,Home Win
+Croatia,Italy,0.423,0.232,0.345,Home Win,Home Win
+Croatia,Bulgaria,0.4,0.256,0.345,Home Win,Draw/ET
+Croatia,Azerbaijan,0.392,0.273,0.335,Home Win,Draw/ET
+Croatia,Norway,0.371,0.284,0.345,Home Win,Draw/ET
+Croatia,Malta,0.387,0.267,0.346,Home Win,Draw/ET
+Croatia,Ghana,0.251,0.387,0.361,Away Win,Draw/ET
+Croatia,Panama,0.309,0.31,0.381,Draw/ET,Draw/ET
+Croatia,England,0.317,0.299,0.383,Draw/ET,Draw/ET
+Curaçao,Ecuador,0.063,0.774,0.163,Away Win,Away Win
+Cyprus,Malta,0.063,0.606,0.331,Away Win,Away Win
+Cyprus,Germany,0.211,0.427,0.362,Away Win,Away Win
+Cyprus,Slovakia,0.177,0.509,0.314,Away Win,Away Win
+Cyprus,Wales,0.168,0.495,0.337,Away Win,Away Win
+Cyprus,Slovakia,0.177,0.482,0.342,Away Win,Away Win
+Cyprus,Wales,0.186,0.479,0.335,Away Win,Away Win
+Cyprus,Germany,0.199,0.448,0.353,Away Win,Away Win
+Cyprus,Italy,0.211,0.433,0.356,Away Win,Draw/ET
+Cyprus,Portugal,0.159,0.478,0.363,Away Win,Away Win
+Cyprus,Iceland,0.168,0.476,0.356,Away Win,Away Win
+Cyprus,Portugal,0.194,0.448,0.358,Away Win,Away Win
+Cyprus,Denmark,0.178,0.486,0.336,Away Win,Away Win
+Cyprus,Iceland,0.17,0.481,0.349,Away Win,Away Win
+Cyprus,Norway,0.177,0.472,0.351,Away Win,Away Win
+Cyprus,Iceland,0.188,0.481,0.332,Away Win,Away Win
+Cyprus,Norway,0.227,0.433,0.34,Away Win,Draw/ET
+Cyprus,Albania,0.22,0.424,0.356,Away Win,Draw/ET
+Cyprus,Slovenia,0.213,0.447,0.339,Away Win,Draw/ET
+Cyprus,Switzerland,0.23,0.433,0.337,Away Win,Draw/ET
+Cyprus,Slovenia,0.218,0.455,0.327,Away Win,Draw/ET
+Cyprus,Albania,0.194,0.504,0.302,Away Win,Away Win
+Cyprus,Switzerland,0.21,0.488,0.302,Away Win,Away Win
+Cyprus,Norway,0.175,0.565,0.26,Away Win,Away Win
+Cyprus,Iceland,0.178,0.566,0.256,Away Win,Away Win
+Cyprus,Bosnia and Herzegovina,0.169,0.592,0.239,Away Win,Away Win
+Cyprus,Wales,0.163,0.606,0.231,Away Win,Away Win
+Cyprus,Belgium,0.168,0.595,0.237,Away Win,Away Win
+Cyprus,Bosnia and Herzegovina,0.15,0.624,0.227,Away Win,Away Win
+Cyprus,Belgium,0.137,0.628,0.235,Away Win,Away Win
+Cyprus,Andorra,0.128,0.627,0.245,Away Win,Away Win
+Cyprus,Israel,0.175,0.554,0.271,Away Win,Away Win
+Czechia,South Africa,0.145,0.478,0.377,Away Win,Away Win
+Czechia,South Korea,0.254,0.388,0.358,Away Win,Draw/ET
+Denmark,England,0.385,0.373,0.242,Home Win,Draw/ET
+Denmark,France,0.292,0.386,0.322,Away Win,Draw/ET
+Denmark,Norway,0.257,0.448,0.295,Away Win,Draw/ET
+Denmark,Uruguay,0.29,0.404,0.306,Away Win,Draw/ET
+Denmark,Italy,0.306,0.382,0.312,Away Win,Draw/ET
+Denmark,Sweden,0.302,0.365,0.333,Away Win,Draw/ET
+Denmark,Bulgaria,0.304,0.363,0.333,Away Win,Draw/ET
+Denmark,Iceland,0.31,0.32,0.37,Draw/ET,Draw/ET
+Denmark,Sweden,0.369,0.284,0.347,Home Win,Draw/ET
+Denmark,Liechtenstein,0.388,0.248,0.365,Home Win,Draw/ET
+Denmark,Spain,0.447,0.204,0.349,Home Win,Home Win
+Denmark,Latvia,0.42,0.216,0.364,Home Win,Home Win
+Denmark,Iceland,0.468,0.189,0.343,Home Win,Home Win
+Denmark,Spain,0.511,0.159,0.33,Home Win,Home Win
+Denmark,Latvia,0.489,0.189,0.321,Home Win,Home Win
+Denmark,Sweden,0.488,0.189,0.323,Home Win,Home Win
+Denmark,Japan,0.494,0.201,0.305,Home Win,Home Win
+Denmark,Netherlands,0.409,0.259,0.332,Home Win,Home Win
+Denmark,Cameroon,0.388,0.283,0.329,Home Win,Draw/ET
+Denmark,Norway,0.36,0.326,0.314,Home Win,Draw/ET
+Denmark,Portugal,0.31,0.373,0.317,Away Win,Draw/ET
+Denmark,Norway,0.308,0.378,0.314,Away Win,Draw/ET
+Denmark,Iceland,0.263,0.412,0.325,Away Win,Draw/ET
+Denmark,Cyprus,0.287,0.38,0.333,Away Win,Draw/ET
+Denmark,Portugal,0.322,0.36,0.318,Away Win,Draw/ET
+Denmark,Germany,0.351,0.346,0.303,Home Win,Draw/ET
+Denmark,Netherlands,0.314,0.363,0.324,Away Win,Draw/ET
+Denmark,Bulgaria,0.306,0.393,0.301,Away Win,Draw/ET
+Denmark,Italy,0.331,0.359,0.31,Away Win,Draw/ET
+Denmark,Bulgaria,0.326,0.363,0.311,Away Win,Draw/ET
+Denmark,Armenia,0.298,0.375,0.326,Away Win,Draw/ET
+Denmark,Italy,0.279,0.375,0.346,Away Win,Draw/ET
+Denmark,Malta,0.269,0.367,0.364,Away Win,Draw/ET
+Denmark,Malta,0.342,0.287,0.371,Draw/ET,Draw/ET
+Denmark,Armenia,0.4,0.228,0.372,Home Win,Home Win
+Ecuador,Italy,0.252,0.391,0.357,Away Win,Draw/ET
+Ecuador,Mexico,0.195,0.464,0.341,Away Win,Away Win
+Ecuador,Germany,0.216,0.453,0.332,Away Win,Away Win
+Ecuador,Poland,0.209,0.471,0.32,Away Win,Away Win
+Ecuador,England,0.222,0.45,0.328,Away Win,Draw/ET
+Ecuador,Venezuela,0.211,0.447,0.342,Away Win,Away Win
+Ecuador,Peru,0.222,0.422,0.356,Away Win,Draw/ET
+Ecuador,Brazil,0.236,0.409,0.355,Away Win,Draw/ET
+Ecuador,Paraguay,0.223,0.417,0.36,Away Win,Draw/ET
+Ecuador,Colombia,0.215,0.416,0.368,Away Win,Draw/ET
+Ecuador,Chile,0.229,0.385,0.387,Draw/ET,Draw/ET
+Ecuador,Argentina,0.225,0.367,0.409,Draw/ET,Draw/ET
+Ecuador,Uruguay,0.231,0.385,0.384,Away Win,Draw/ET
+Ecuador,Brazil,0.226,0.402,0.372,Away Win,Draw/ET
+Ecuador,Paraguay,0.189,0.411,0.4,Away Win,Away Win
+Ecuador,Argentina,0.218,0.372,0.41,Draw/ET,Draw/ET
+Ecuador,Uruguay,0.222,0.364,0.415,Draw/ET,Draw/ET
+Ecuador,Colombia,0.215,0.375,0.41,Draw/ET,Draw/ET
+Ecuador,Venezuela,0.218,0.4,0.382,Away Win,Draw/ET
+Ecuador,Peru,0.235,0.355,0.41,Draw/ET,Draw/ET
+Ecuador,Paraguay,0.25,0.332,0.418,Draw/ET,Draw/ET
+Ecuador,Colombia,0.283,0.338,0.379,Draw/ET,Draw/ET
+Ecuador,Chile,0.286,0.329,0.384,Draw/ET,Draw/ET
+Ecuador,Argentina,0.292,0.311,0.397,Draw/ET,Draw/ET
+Ecuador,Uruguay,0.285,0.328,0.388,Draw/ET,Draw/ET
+Ecuador,Venezuela,0.275,0.337,0.388,Draw/ET,Draw/ET
+Ecuador,Paraguay,0.281,0.348,0.37,Draw/ET,Draw/ET
+Ecuador,Argentina,0.285,0.346,0.369,Draw/ET,Draw/ET
+Ecuador,Uruguay,0.266,0.347,0.387,Draw/ET,Draw/ET
+Ecuador,Peru,0.261,0.36,0.379,Draw/ET,Draw/ET
+Ecuador,Colombia,0.273,0.368,0.358,Away Win,Draw/ET
+Ecuador,Bolivia,0.282,0.364,0.354,Away Win,Draw/ET
+Ecuador,Chile,0.324,0.341,0.335,Away Win,Draw/ET
+Ecuador,France,0.312,0.352,0.336,Away Win,Draw/ET
+Ecuador,Switzerland,0.295,0.388,0.317,Away Win,Draw/ET
+Ecuador,Bolivia,0.324,0.381,0.294,Away Win,Draw/ET
+Ecuador,Uruguay,0.361,0.338,0.301,Home Win,Draw/ET
+Ecuador,Argentina,0.347,0.34,0.314,Home Win,Draw/ET
+Ecuador,Venezuela,0.351,0.334,0.315,Home Win,Draw/ET
+Ecuador,Germany,0.31,0.353,0.337,Away Win,Draw/ET
+Ecuador,Curaçao,0.328,0.346,0.326,Away Win,Draw/ET
+Egypt,New Zealand,0.323,0.343,0.334,Away Win,Draw/ET
+Egypt,Belgium,0.323,0.347,0.33,Away Win,Draw/ET
+England,Slovakia,0.349,0.337,0.314,Home Win,Draw/ET
+England,Argentina,0.423,0.274,0.303,Home Win,Home Win
+England,Denmark,0.373,0.301,0.326,Home Win,Draw/ET
+England,Brazil,0.39,0.295,0.315,Home Win,Draw/ET
+England,Turkey,0.355,0.318,0.327,Home Win,Draw/ET
+England,Turkey,0.364,0.312,0.324,Home Win,Draw/ET
+England,Switzerland,0.366,0.306,0.329,Home Win,Draw/ET
+England,France,0.389,0.29,0.322,Home Win,Draw/ET
+England,Croatia,0.349,0.329,0.321,Home Win,Draw/ET
+England,Portugal,0.369,0.318,0.313,Home Win,Draw/ET
+England,Austria,0.36,0.353,0.287,Home Win,Draw/ET
+England,Poland,0.41,0.303,0.288,Home Win,Draw/ET
+England,Paraguay,0.413,0.283,0.304,Home Win,Draw/ET
+England,Ecuador,0.428,0.274,0.298,Home Win,Home Win
+England,Portugal,0.428,0.272,0.301,Home Win,Home Win
+England,Croatia,0.451,0.262,0.288,Home Win,Home Win
+England,Sweden,0.445,0.27,0.284,Home Win,Home Win
+England,Israel,0.44,0.239,0.321,Home Win,Home Win
+England,Russia,0.43,0.24,0.33,Home Win,Home Win
+England,Estonia,0.434,0.248,0.319,Home Win,Home Win
+England,Croatia,0.472,0.223,0.305,Home Win,Home Win
+England,Israel,0.449,0.241,0.309,Home Win,Home Win
+England,Andorra,0.456,0.202,0.341,Home Win,Home Win
+England,Estonia,0.522,0.14,0.339,Home Win,Home Win
+England,Russia,0.573,0.117,0.31,Home Win,Home Win
+England,Andorra,0.568,0.135,0.296,Home Win,Home Win
+England,Croatia,0.633,0.099,0.268,Home Win,Home Win
+England,Belarus,0.595,0.116,0.289,Home Win,Home Win
+England,Croatia,0.627,0.099,0.274,Home Win,Home Win
+England,Bulgaria,0.638,0.113,0.249,Home Win,Home Win
+England,Montenegro,0.594,0.155,0.251,Home Win,Home Win
+England,United States,0.553,0.171,0.276,Home Win,Home Win
+England,Algeria,0.551,0.16,0.29,Home Win,Home Win
+England,Switzerland,0.505,0.189,0.306,Home Win,Home Win
+England,Slovenia,0.507,0.186,0.307,Home Win,Home Win
+England,Germany,0.489,0.194,0.317,Home Win,Home Win
+England,Switzerland,0.443,0.202,0.355,Home Win,Home Win
+England,Wales,0.431,0.211,0.358,Home Win,Home Win
+England,Wales,0.454,0.21,0.336,Home Win,Home Win
+England,Bulgaria,0.483,0.192,0.325,Home Win,Home Win
+England,Montenegro,0.471,0.21,0.32,Home Win,Home Win
+England,Italy,0.473,0.209,0.319,Home Win,Home Win
+England,Ukraine,0.469,0.237,0.294,Home Win,Home Win
+England,France,0.506,0.211,0.284,Home Win,Home Win
+England,Sweden,0.5,0.233,0.267,Home Win,Home Win
+England,Ukraine,0.465,0.262,0.273,Home Win,Home Win
+England,Poland,0.439,0.291,0.27,Home Win,Home Win
+England,Poland,0.43,0.304,0.266,Home Win,Home Win
+England,Ukraine,0.437,0.284,0.279,Home Win,Home Win
+England,Switzerland,0.431,0.258,0.311,Home Win,Home Win
+England,Uruguay,0.435,0.268,0.298,Home Win,Home Win
+England,Ghana,0.431,0.232,0.337,Home Win,Home Win
+England,Croatia,0.465,0.212,0.323,Home Win,Home Win
+England,Panama,0.441,0.224,0.335,Home Win,Home Win
+Estonia,Croatia,0.099,0.525,0.376,Away Win,Away Win
+Estonia,Belgium,0.107,0.513,0.38,Away Win,Away Win
+Estonia,Israel,0.109,0.508,0.383,Away Win,Away Win
+Estonia,Russia,0.118,0.496,0.386,Away Win,Away Win
+Estonia,Russia,0.121,0.536,0.343,Away Win,Away Win
+Estonia,Croatia,0.118,0.551,0.331,Away Win,Away Win
+Estonia,England,0.114,0.548,0.338,Away Win,Away Win
+Estonia,Andorra,0.107,0.571,0.322,Away Win,Away Win
+Estonia,Israel,0.143,0.526,0.331,Away Win,Away Win
+Estonia,Croatia,0.143,0.543,0.314,Away Win,Away Win
+Estonia,England,0.131,0.575,0.294,Away Win,Away Win
+Estonia,Andorra,0.12,0.568,0.313,Away Win,Away Win
+Estonia,Spain,0.162,0.503,0.335,Away Win,Away Win
+Estonia,Italy,0.154,0.532,0.314,Away Win,Away Win
+Estonia,Slovenia,0.17,0.508,0.322,Away Win,Away Win
+Estonia,Serbia,0.14,0.543,0.318,Away Win,Away Win
+Estonia,Serbia,0.154,0.533,0.313,Away Win,Away Win
+Estonia,Italy,0.17,0.501,0.329,Away Win,Away Win
+Estonia,Slovenia,0.184,0.492,0.324,Away Win,Away Win
+Estonia,Romania,0.154,0.545,0.301,Away Win,Away Win
+Estonia,Hungary,0.181,0.503,0.316,Away Win,Away Win
+Estonia,Turkey,0.194,0.488,0.318,Away Win,Away Win
+Estonia,Andorra,0.195,0.509,0.297,Away Win,Away Win
+Estonia,Andorra,0.249,0.423,0.328,Away Win,Draw/ET
+Estonia,Netherlands,0.316,0.359,0.325,Away Win,Draw/ET
+Estonia,Turkey,0.306,0.379,0.315,Away Win,Draw/ET
+Estonia,Netherlands,0.295,0.373,0.332,Away Win,Draw/ET
+Estonia,Hungary,0.263,0.402,0.335,Away Win,Draw/ET
+Estonia,Romania,0.252,0.418,0.33,Away Win,Draw/ET
+Finland,Azerbaijan,0.393,0.242,0.365,Home Win,Home Win
+Finland,Portugal,0.523,0.194,0.283,Home Win,Home Win
+Finland,Armenia,0.383,0.283,0.335,Home Win,Draw/ET
+Finland,Poland,0.409,0.264,0.327,Home Win,Home Win
+Finland,Armenia,0.367,0.301,0.332,Home Win,Draw/ET
+Finland,Kazakhstan,0.384,0.284,0.332,Home Win,Draw/ET
+Finland,Serbia,0.404,0.253,0.343,Home Win,Home Win
+Finland,Belgium,0.38,0.276,0.344,Home Win,Draw/ET
+Finland,Kazakhstan,0.338,0.284,0.379,Draw/ET,Draw/ET
+Finland,Poland,0.395,0.227,0.378,Home Win,Home Win
+Finland,Azerbaijan,0.359,0.247,0.394,Draw/ET,Draw/ET
+Finland,Azerbaijan,0.392,0.199,0.409,Draw/ET,Home Win
+Finland,Serbia,0.397,0.203,0.4,Draw/ET,Home Win
+Finland,Belgium,0.369,0.246,0.385,Draw/ET,Draw/ET
+Finland,Portugal,0.381,0.229,0.39,Draw/ET,Home Win
+Finland,Germany,0.364,0.276,0.36,Home Win,Draw/ET
+Finland,Netherlands,0.312,0.351,0.337,Away Win,Draw/ET
+Finland,Sweden,0.275,0.393,0.332,Away Win,Draw/ET
+Finland,Sweden,0.231,0.454,0.315,Away Win,Draw/ET
+Finland,Hungary,0.189,0.48,0.331,Away Win,Away Win
+Finland,France,0.189,0.455,0.356,Away Win,Away Win
+Finland,Georgia,0.169,0.493,0.338,Away Win,Away Win
+Finland,Belarus,0.187,0.445,0.368,Away Win,Away Win
+Finland,Spain,0.213,0.406,0.381,Away Win,Draw/ET
+Finland,Spain,0.218,0.399,0.383,Away Win,Draw/ET
+Finland,Belarus,0.212,0.44,0.347,Away Win,Away Win
+Finland,Georgia,0.251,0.418,0.331,Away Win,Draw/ET
+Finland,France,0.274,0.414,0.312,Away Win,Draw/ET
+France,Senegal,0.714,0.129,0.157,Home Win,Home Win
+France,Uruguay,0.604,0.14,0.257,Home Win,Home Win
+France,Cyprus,0.576,0.152,0.273,Home Win,Home Win
+France,Malta,0.62,0.133,0.247,Home Win,Home Win
+France,Denmark,0.687,0.108,0.205,Home Win,Home Win
+France,Slovenia,0.645,0.116,0.238,Home Win,Home Win
+France,England,0.64,0.122,0.238,Home Win,Home Win
+France,Greece,0.594,0.131,0.276,Home Win,Home Win
+France,Croatia,0.584,0.142,0.274,Home Win,Home Win
+France,Switzerland,0.576,0.143,0.281,Home Win,Home Win
+France,Italy,0.547,0.147,0.306,Home Win,Home Win
+France,Switzerland,0.457,0.191,0.352,Home Win,Home Win
+France,South Korea,0.454,0.199,0.347,Home Win,Home Win
+France,Georgia,0.432,0.196,0.372,Home Win,Home Win
+France,Scotland,0.473,0.187,0.34,Home Win,Home Win
+France,Togo,0.48,0.173,0.347,Home Win,Home Win
+France,Spain,0.506,0.15,0.344,Home Win,Home Win
+France,Brazil,0.479,0.176,0.345,Home Win,Home Win
+France,Italy,0.464,0.178,0.357,Home Win,Home Win
+France,Portugal,0.448,0.185,0.367,Home Win,Home Win
+France,Ukraine,0.437,0.211,0.352,Home Win,Home Win
+France,Georgia,0.407,0.205,0.388,Home Win,Home Win
+France,Scotland,0.431,0.191,0.378,Home Win,Home Win
+France,Lithuania,0.398,0.21,0.392,Home Win,Home Win
+France,Lithuania,0.436,0.17,0.393,Home Win,Home Win
+France,Italy,0.495,0.135,0.371,Home Win,Home Win
+France,Ukraine,0.499,0.138,0.362,Home Win,Home Win
+France,Italy,0.515,0.127,0.358,Home Win,Home Win
+France,Serbia,0.49,0.147,0.362,Home Win,Home Win
+France,Romania,0.464,0.147,0.388,Home Win,Home Win
+France,Netherlands,0.457,0.161,0.382,Home Win,Home Win
+France,Austria,0.402,0.206,0.392,Home Win,Home Win
+France,Romania,0.382,0.214,0.404,Draw/ET,Home Win
+France,Austria,0.393,0.216,0.391,Home Win,Home Win
+France,Belarus,0.403,0.212,0.385,Home Win,Home Win
+France,Luxembourg,0.416,0.195,0.389,Home Win,Home Win
+France,Mexico,0.46,0.183,0.357,Home Win,Home Win
+France,South Africa,0.445,0.195,0.361,Home Win,Home Win
+France,Bosnia and Herzegovina,0.48,0.187,0.333,Home Win,Home Win
+France,Uruguay,0.462,0.201,0.338,Home Win,Home Win
+France,Albania,0.432,0.204,0.365,Home Win,Home Win
+France,Bosnia and Herzegovina,0.432,0.203,0.365,Home Win,Home Win
+France,Luxembourg,0.438,0.219,0.343,Home Win,Home Win
+France,Belarus,0.444,0.229,0.327,Home Win,Home Win
+France,Albania,0.472,0.218,0.31,Home Win,Home Win
+France,Romania,0.48,0.205,0.315,Home Win,Home Win
+France,England,0.472,0.217,0.311,Home Win,Home Win
+France,Belarus,0.475,0.2,0.325,Home Win,Home Win
+France,Ukraine,0.469,0.202,0.329,Home Win,Home Win
+France,Sweden,0.465,0.188,0.347,Home Win,Home Win
+France,Spain,0.379,0.226,0.395,Draw/ET,Home Win
+France,Finland,0.336,0.255,0.409,Draw/ET,Draw/ET
+France,Spain,0.331,0.244,0.424,Draw/ET,Draw/ET
+France,Georgia,0.301,0.272,0.426,Draw/ET,Draw/ET
+France,Spain,0.351,0.264,0.385,Draw/ET,Draw/ET
+France,Finland,0.295,0.297,0.408,Draw/ET,Draw/ET
+France,Ukraine,0.3,0.291,0.409,Draw/ET,Draw/ET
+France,Georgia,0.318,0.281,0.401,Draw/ET,Draw/ET
+France,Belarus,0.368,0.222,0.409,Draw/ET,Draw/ET
+France,Ukraine,0.369,0.22,0.411,Draw/ET,Draw/ET
+France,Germany,0.391,0.195,0.414,Draw/ET,Home Win
+France,Nigeria,0.328,0.228,0.444,Draw/ET,Draw/ET
+France,Switzerland,0.379,0.199,0.422,Draw/ET,Home Win
+France,Ecuador,0.382,0.208,0.41,Draw/ET,Home Win
+France,Iraq,0.464,0.212,0.324,Home Win,Home Win
+France,Senegal,0.485,0.187,0.328,Home Win,Home Win
+France,Norway,0.495,0.188,0.317,Home Win,Home Win
+Georgia,France,0.236,0.37,0.394,Draw/ET,Draw/ET
+Georgia,Italy,0.149,0.45,0.401,Away Win,Away Win
+Georgia,Ukraine,0.128,0.488,0.384,Away Win,Away Win
+Georgia,Ukraine,0.135,0.487,0.378,Away Win,Away Win
+Georgia,Scotland,0.147,0.477,0.376,Away Win,Away Win
+Georgia,Lithuania,0.162,0.476,0.362,Away Win,Away Win
+Georgia,Scotland,0.18,0.44,0.38,Away Win,Away Win
+Georgia,Lithuania,0.175,0.456,0.369,Away Win,Away Win
+Georgia,France,0.213,0.428,0.359,Away Win,Away Win
+Georgia,Italy,0.213,0.447,0.34,Away Win,Away Win
+Georgia,Italy,0.201,0.486,0.313,Away Win,Away Win
+Georgia,Latvia,0.176,0.525,0.299,Away Win,Away Win
+Georgia,Croatia,0.179,0.51,0.311,Away Win,Away Win
+Georgia,Latvia,0.153,0.562,0.284,Away Win,Away Win
+Georgia,Greece,0.164,0.52,0.316,Away Win,Away Win
+Georgia,Israel,0.147,0.544,0.31,Away Win,Away Win
+Georgia,Croatia,0.165,0.506,0.329,Away Win,Away Win
+Georgia,Malta,0.171,0.487,0.342,Away Win,Away Win
+Georgia,Belarus,0.229,0.414,0.357,Away Win,Draw/ET
+Georgia,Spain,0.229,0.423,0.349,Away Win,Draw/ET
+Georgia,Finland,0.209,0.444,0.347,Away Win,Away Win
+Georgia,Belarus,0.206,0.472,0.322,Away Win,Away Win
+Georgia,France,0.215,0.444,0.342,Away Win,Away Win
+Georgia,Finland,0.205,0.469,0.325,Away Win,Away Win
+Georgia,France,0.216,0.433,0.35,Away Win,Away Win
+Georgia,Spain,0.169,0.495,0.336,Away Win,Away Win
+Germany,Paraguay,0.527,0.112,0.361,Home Win,Home Win
+Germany,United States,0.465,0.158,0.377,Home Win,Home Win
+Germany,Brazil,0.439,0.214,0.347,Home Win,Home Win
+Germany,Lithuania,0.365,0.265,0.37,Draw/ET,Draw/ET
+Germany,South Korea,0.427,0.233,0.339,Home Win,Home Win
+Germany,Lithuania,0.417,0.231,0.352,Home Win,Home Win
+Germany,Scotland,0.447,0.215,0.338,Home Win,Home Win
+Germany,Scotland,0.436,0.238,0.326,Home Win,Home Win
+Germany,Netherlands,0.443,0.24,0.317,Home Win,Home Win
+Germany,Latvia,0.428,0.244,0.328,Home Win,Home Win
+Germany,Poland,0.48,0.195,0.325,Home Win,Home Win
+Germany,Sweden,0.424,0.207,0.369,Home Win,Home Win
+Germany,Argentina,0.407,0.198,0.395,Home Win,Home Win
+Germany,Italy,0.358,0.221,0.421,Draw/ET,Draw/ET
+Germany,Portugal,0.326,0.241,0.433,Draw/ET,Draw/ET
+Germany,Slovakia,0.311,0.265,0.424,Draw/ET,Draw/ET
+Germany,Cyprus,0.334,0.242,0.424,Draw/ET,Draw/ET
+Germany,Ecuador,0.342,0.241,0.417,Draw/ET,Draw/ET
+Germany,Slovakia,0.362,0.24,0.397,Draw/ET,Draw/ET
+Germany,Cyprus,0.4,0.238,0.362,Home Win,Home Win
+Germany,Wales,0.455,0.216,0.329,Home Win,Home Win
+Germany,Wales,0.496,0.177,0.327,Home Win,Home Win
+Germany,Poland,0.522,0.14,0.338,Home Win,Home Win
+Germany,Turkey,0.531,0.141,0.327,Home Win,Home Win
+Germany,Spain,0.525,0.177,0.297,Home Win,Home Win
+Germany,Russia,0.505,0.204,0.29,Home Win,Home Win
+Germany,Wales,0.483,0.226,0.292,Home Win,Home Win
+Germany,Croatia,0.456,0.213,0.331,Home Win,Home Win
+Germany,Portugal,0.436,0.25,0.314,Home Win,Home Win
+Germany,Austria,0.417,0.299,0.283,Home Win,Home Win
+Germany,Finland,0.429,0.273,0.298,Home Win,Home Win
+Germany,Azerbaijan,0.432,0.239,0.329,Home Win,Home Win
+Germany,Turkey,0.504,0.179,0.316,Home Win,Home Win
+Germany,Australia,0.521,0.165,0.313,Home Win,Home Win
+Germany,Serbia,0.539,0.172,0.289,Home Win,Home Win
+Germany,England,0.556,0.149,0.295,Home Win,Home Win
+Germany,Spain,0.559,0.143,0.298,Home Win,Home Win
+Germany,Belgium,0.518,0.18,0.303,Home Win,Home Win
+Germany,Kazakhstan,0.544,0.173,0.283,Home Win,Home Win
+Germany,Ghana,0.55,0.173,0.277,Home Win,Home Win
+Germany,Argentina,0.562,0.172,0.266,Home Win,Home Win
+Germany,Uruguay,0.544,0.195,0.261,Home Win,Home Win
+Germany,Kazakhstan,0.536,0.209,0.255,Home Win,Home Win
+Germany,Austria,0.594,0.162,0.244,Home Win,Home Win
+Germany,Belgium,0.652,0.127,0.221,Home Win,Home Win
+Germany,Austria,0.657,0.131,0.212,Home Win,Home Win
+Germany,Azerbaijan,0.631,0.146,0.223,Home Win,Home Win
+Germany,Turkey,0.656,0.131,0.212,Home Win,Home Win
+Germany,Portugal,0.667,0.119,0.214,Home Win,Home Win
+Germany,Greece,0.664,0.121,0.215,Home Win,Home Win
+Germany,Italy,0.614,0.14,0.246,Home Win,Home Win
+Germany,Sweden,0.572,0.153,0.276,Home Win,Home Win
+Germany,Netherlands,0.531,0.158,0.31,Home Win,Home Win
+Germany,Denmark,0.486,0.187,0.327,Home Win,Home Win
+Germany,Austria,0.448,0.209,0.344,Home Win,Home Win
+Germany,Kazakhstan,0.47,0.203,0.327,Home Win,Home Win
+Germany,Austria,0.515,0.156,0.329,Home Win,Home Win
+Germany,Kazakhstan,0.534,0.152,0.314,Home Win,Home Win
+Germany,Sweden,0.587,0.128,0.285,Home Win,Home Win
+Germany,Scotland,0.59,0.13,0.28,Home Win,Home Win
+Germany,Portugal,0.62,0.106,0.274,Home Win,Home Win
+Germany,Ghana,0.628,0.107,0.265,Home Win,Home Win
+Germany,Algeria,0.626,0.112,0.263,Home Win,Home Win
+Germany,Argentina,0.602,0.119,0.279,Home Win,Home Win
+Germany,United States,0.57,0.135,0.295,Home Win,Home Win
+Germany,France,0.534,0.149,0.317,Home Win,Home Win
+Germany,Brazil,0.544,0.15,0.306,Home Win,Home Win
+Germany,Poland,0.538,0.18,0.283,Home Win,Home Win
+Germany,Scotland,0.535,0.174,0.291,Home Win,Home Win
+Germany,Curaçao,0.384,0.211,0.405,Draw/ET,Home Win
+Germany,Ecuador,0.397,0.196,0.407,Draw/ET,Home Win
+Ghana,Italy,0.211,0.461,0.328,Away Win,Away Win
+Ghana,Brazil,0.146,0.512,0.342,Away Win,Away Win
+Ghana,Australia,0.117,0.508,0.375,Away Win,Away Win
+Ghana,Germany,0.144,0.448,0.408,Away Win,Away Win
+Ghana,Serbia,0.141,0.452,0.408,Away Win,Away Win
+Ghana,United States,0.164,0.434,0.402,Away Win,Away Win
+Ghana,Uruguay,0.183,0.427,0.391,Away Win,Away Win
+Ghana,United States,0.182,0.404,0.414,Draw/ET,Away Win
+Ghana,Germany,0.198,0.371,0.431,Draw/ET,Draw/ET
+Ghana,Portugal,0.205,0.365,0.43,Draw/ET,Draw/ET
+Ghana,Panama,0.236,0.409,0.355,Away Win,Draw/ET
+Ghana,England,0.222,0.441,0.338,Away Win,Draw/ET
+Ghana,Croatia,0.194,0.49,0.315,Away Win,Away Win
+Greece,Armenia,0.139,0.462,0.399,Away Win,Away Win
+Greece,Ukraine,0.294,0.343,0.362,Draw/ET,Draw/ET
+Greece,Spain,0.287,0.339,0.374,Draw/ET,Draw/ET
+Greece,Spain,0.268,0.359,0.372,Draw/ET,Draw/ET
+Greece,Portugal,0.272,0.37,0.358,Away Win,Draw/ET
+Greece,Russia,0.285,0.384,0.331,Away Win,Draw/ET
+Greece,France,0.3,0.376,0.324,Away Win,Draw/ET
+Greece,Norway,0.319,0.365,0.316,Away Win,Draw/ET
+Greece,Bosnia and Herzegovina,0.301,0.377,0.322,Away Win,Draw/ET
+Greece,Turkey,0.339,0.36,0.301,Away Win,Draw/ET
+Greece,Hungary,0.356,0.348,0.297,Home Win,Draw/ET
+Greece,Bosnia and Herzegovina,0.382,0.311,0.306,Home Win,Draw/ET
+Greece,Malta,0.404,0.269,0.327,Home Win,Home Win
+Greece,Malta,0.46,0.223,0.317,Home Win,Home Win
+Greece,Norway,0.529,0.171,0.301,Home Win,Home Win
+Greece,Turkey,0.527,0.184,0.29,Home Win,Home Win
+Greece,Hungary,0.495,0.189,0.316,Home Win,Home Win
+Greece,Sweden,0.523,0.18,0.298,Home Win,Home Win
+Greece,Russia,0.501,0.197,0.302,Home Win,Home Win
+Greece,Spain,0.464,0.232,0.304,Home Win,Home Win
+Greece,Latvia,0.374,0.301,0.326,Home Win,Draw/ET
+Greece,Argentina,0.336,0.334,0.331,Home Win,Draw/ET
+Greece,South Korea,0.307,0.36,0.333,Away Win,Draw/ET
+Greece,Malta,0.301,0.381,0.318,Away Win,Draw/ET
+Greece,Croatia,0.329,0.348,0.323,Away Win,Draw/ET
+Greece,Malta,0.319,0.358,0.323,Away Win,Draw/ET
+Greece,Israel,0.379,0.283,0.338,Home Win,Draw/ET
+Greece,Latvia,0.411,0.259,0.33,Home Win,Home Win
+Greece,Georgia,0.412,0.25,0.338,Home Win,Home Win
+Greece,Russia,0.457,0.199,0.344,Home Win,Home Win
+Greece,Lithuania,0.465,0.211,0.324,Home Win,Home Win
+Greece,Bosnia and Herzegovina,0.438,0.217,0.344,Home Win,Home Win
+Greece,Poland,0.453,0.208,0.339,Home Win,Home Win
+Greece,Germany,0.411,0.258,0.331,Home Win,Home Win
+Greece,Latvia,0.372,0.306,0.322,Home Win,Draw/ET
+Greece,Slovakia,0.378,0.309,0.312,Home Win,Draw/ET
+Greece,Latvia,0.378,0.327,0.295,Home Win,Draw/ET
+Greece,Slovakia,0.406,0.264,0.33,Home Win,Home Win
+Greece,Liechtenstein,0.394,0.27,0.336,Home Win,Home Win
+Greece,Romania,0.453,0.22,0.326,Home Win,Home Win
+Greece,Bosnia and Herzegovina,0.458,0.211,0.331,Home Win,Home Win
+Greece,Lithuania,0.481,0.186,0.333,Home Win,Home Win
+Greece,Liechtenstein,0.5,0.184,0.315,Home Win,Home Win
+Greece,Romania,0.527,0.145,0.327,Home Win,Home Win
+Haiti,Scotland,0.258,0.42,0.322,Away Win,Draw/ET
+Haiti,Morocco,0.233,0.428,0.339,Away Win,Draw/ET
+Haiti,Brazil,0.204,0.475,0.321,Away Win,Away Win
+Honduras,Switzerland,0.09,0.693,0.217,Away Win,Away Win
+Honduras,United States,0.171,0.565,0.264,Away Win,Away Win
+Honduras,Mexico,0.188,0.512,0.3,Away Win,Away Win
+Honduras,Panama,0.2,0.468,0.332,Away Win,Away Win
+Honduras,Jamaica,0.215,0.454,0.331,Away Win,Away Win
+Honduras,Panama,0.243,0.404,0.354,Away Win,Draw/ET
+Honduras,Mexico,0.24,0.382,0.378,Away Win,Draw/ET
+Honduras,Jamaica,0.27,0.335,0.395,Draw/ET,Draw/ET
+Honduras,Mexico,0.284,0.322,0.394,Draw/ET,Draw/ET
+Honduras,Canada,0.263,0.337,0.4,Draw/ET,Draw/ET
+Hungary,Bosnia and Herzegovina,0.152,0.482,0.366,Away Win,Away Win
+Hungary,Malta,0.248,0.371,0.381,Draw/ET,Draw/ET
+Hungary,Greece,0.339,0.25,0.411,Draw/ET,Draw/ET
+Hungary,Greece,0.292,0.281,0.427,Draw/ET,Draw/ET
+Hungary,Norway,0.272,0.322,0.406,Draw/ET,Draw/ET
+Hungary,Turkey,0.257,0.352,0.392,Draw/ET,Draw/ET
+Hungary,Netherlands,0.249,0.369,0.382,Draw/ET,Draw/ET
+Hungary,Sweden,0.23,0.37,0.4,Draw/ET,Draw/ET
+Hungary,Finland,0.215,0.401,0.383,Away Win,Draw/ET
+Hungary,Netherlands,0.192,0.458,0.35,Away Win,Away Win
+Hungary,Netherlands,0.176,0.485,0.339,Away Win,Away Win
+Hungary,Turkey,0.162,0.493,0.345,Away Win,Away Win
+Hungary,Andorra,0.174,0.484,0.342,Away Win,Away Win
+Hungary,Estonia,0.244,0.416,0.34,Away Win,Draw/ET
+Hungary,Romania,0.303,0.373,0.324,Away Win,Draw/ET
+Hungary,Estonia,0.308,0.363,0.329,Away Win,Draw/ET
+Hungary,Andorra,0.333,0.337,0.331,Away Win,Draw/ET
+Hungary,Turkey,0.449,0.236,0.315,Home Win,Home Win
+Hungary,Romania,0.5,0.212,0.288,Home Win,Home Win
+Hungary,Netherlands,0.494,0.212,0.295,Home Win,Home Win
+Iceland,Lithuania,0.244,0.354,0.402,Draw/ET,Draw/ET
+Iceland,Denmark,0.367,0.298,0.335,Home Win,Draw/ET
+Iceland,Sweden,0.256,0.373,0.371,Away Win,Draw/ET
+Iceland,Liechtenstein,0.218,0.422,0.36,Away Win,Draw/ET
+Iceland,Spain,0.26,0.383,0.357,Away Win,Draw/ET
+Iceland,Latvia,0.219,0.428,0.353,Away Win,Draw/ET
+Iceland,Spain,0.226,0.418,0.356,Away Win,Draw/ET
+Iceland,Sweden,0.194,0.499,0.308,Away Win,Away Win
+Iceland,Liechtenstein,0.145,0.555,0.299,Away Win,Away Win
+Iceland,Denmark,0.18,0.512,0.308,Away Win,Away Win
+Iceland,Scotland,0.174,0.521,0.304,Away Win,Away Win
+Iceland,Netherlands,0.139,0.557,0.304,Away Win,Away Win
+Iceland,Denmark,0.131,0.576,0.292,Away Win,Away Win
+Iceland,Cyprus,0.119,0.59,0.291,Away Win,Away Win
+Iceland,Cyprus,0.145,0.524,0.331,Away Win,Away Win
+Iceland,Norway,0.17,0.486,0.344,Away Win,Away Win
+Iceland,Portugal,0.142,0.535,0.323,Away Win,Away Win
+Iceland,Norway,0.144,0.539,0.317,Away Win,Away Win
+Iceland,Switzerland,0.149,0.543,0.308,Away Win,Away Win
+Iceland,Cyprus,0.17,0.493,0.337,Away Win,Away Win
+Iceland,Albania,0.188,0.487,0.324,Away Win,Away Win
+Iceland,Slovenia,0.194,0.479,0.327,Away Win,Away Win
+Iceland,Albania,0.187,0.489,0.323,Away Win,Away Win
+Iceland,Cyprus,0.214,0.445,0.341,Away Win,Away Win
+Iceland,Croatia,0.255,0.361,0.384,Draw/ET,Draw/ET
+Iceland,Slovenia,0.251,0.375,0.374,Away Win,Draw/ET
+Iceland,Switzerland,0.276,0.379,0.345,Away Win,Draw/ET
+Iceland,Norway,0.256,0.405,0.339,Away Win,Draw/ET
+Iceland,Croatia,0.242,0.412,0.346,Away Win,Draw/ET
+Iceland,Kazakhstan,0.225,0.442,0.332,Away Win,Away Win
+Iceland,Latvia,0.249,0.405,0.346,Away Win,Draw/ET
+Iceland,Kazakhstan,0.259,0.419,0.322,Away Win,Draw/ET
+Iceland,Netherlands,0.328,0.339,0.333,Away Win,Draw/ET
+Iceland,Turkey,0.314,0.354,0.332,Away Win,Draw/ET
+Iraq,France,0.092,0.584,0.324,Away Win,Away Win
+Iraq,Senegal,0.076,0.659,0.265,Away Win,Away Win
+Israel,Croatia,0.629,0.145,0.226,Home Win,Home Win
+Israel,Estonia,0.419,0.287,0.294,Home Win,Home Win
+Israel,Russia,0.457,0.251,0.292,Home Win,Home Win
+Israel,England,0.418,0.291,0.292,Home Win,Home Win
+Israel,Estonia,0.364,0.347,0.289,Home Win,Draw/ET
+Israel,Russia,0.406,0.299,0.295,Home Win,Draw/ET
+Israel,Andorra,0.39,0.319,0.291,Home Win,Draw/ET
+Israel,England,0.411,0.291,0.297,Home Win,Home Win
+Israel,Croatia,0.4,0.31,0.29,Home Win,Draw/ET
+Israel,Latvia,0.353,0.344,0.303,Home Win,Draw/ET
+Israel,Georgia,0.371,0.309,0.32,Home Win,Draw/ET
+Israel,Greece,0.41,0.26,0.33,Home Win,Home Win
+Israel,Latvia,0.356,0.299,0.345,Home Win,Draw/ET
+Israel,Croatia,0.37,0.271,0.359,Home Win,Draw/ET
+Israel,Malta,0.285,0.342,0.373,Draw/ET,Draw/ET
+Israel,Russia,0.353,0.274,0.373,Draw/ET,Draw/ET
+Israel,Luxembourg,0.34,0.276,0.384,Draw/ET,Draw/ET
+Israel,Azerbaijan,0.38,0.259,0.36,Home Win,Draw/ET
+Israel,Luxembourg,0.391,0.264,0.345,Home Win,Home Win
+Israel,Portugal,0.471,0.226,0.303,Home Win,Home Win
+Israel,Azerbaijan,0.434,0.263,0.303,Home Win,Home Win
+Israel,Russia,0.482,0.225,0.293,Home Win,Home Win
+Israel,Portugal,0.409,0.281,0.311,Home Win,Home Win
+Israel,Wales,0.416,0.301,0.283,Home Win,Draw/ET
+Israel,Belgium,0.347,0.361,0.292,Away Win,Draw/ET
+Israel,Andorra,0.294,0.396,0.311,Away Win,Draw/ET
+Israel,Cyprus,0.3,0.352,0.348,Away Win,Draw/ET
+Israel,Bosnia and Herzegovina,0.335,0.298,0.368,Draw/ET,Draw/ET
+Israel,Wales,0.307,0.343,0.35,Draw/ET,Draw/ET
+Israel,Belgium,0.321,0.346,0.333,Away Win,Draw/ET
+Italy,Croatia,0.525,0.157,0.318,Home Win,Home Win
+Italy,Azerbaijan,0.462,0.211,0.328,Home Win,Home Win
+Italy,Wales,0.587,0.151,0.263,Home Win,Home Win
+Italy,South Korea,0.594,0.146,0.26,Home Win,Home Win
+Italy,Mexico,0.567,0.158,0.275,Home Win,Home Win
+Italy,Sweden,0.546,0.164,0.29,Home Win,Home Win
+Italy,Bulgaria,0.512,0.173,0.315,Home Win,Home Win
+Italy,Denmark,0.498,0.175,0.327,Home Win,Home Win
+Italy,Scotland,0.491,0.182,0.327,Home Win,Home Win
+Italy,Lithuania,0.444,0.202,0.353,Home Win,Home Win
+Italy,Ukraine,0.448,0.201,0.351,Home Win,Home Win
+Italy,Ghana,0.449,0.206,0.345,Home Win,Home Win
+Italy,United States,0.477,0.195,0.327,Home Win,Home Win
+Italy,Ukraine,0.496,0.196,0.309,Home Win,Home Win
+Italy,Australia,0.504,0.201,0.294,Home Win,Home Win
+Italy,France,0.516,0.186,0.298,Home Win,Home Win
+Italy,France,0.491,0.215,0.295,Home Win,Home Win
+Italy,Georgia,0.437,0.248,0.315,Home Win,Home Win
+Italy,Germany,0.468,0.228,0.304,Home Win,Home Win
+Italy,Scotland,0.434,0.248,0.319,Home Win,Home Win
+Italy,France,0.442,0.235,0.323,Home Win,Home Win
+Italy,Georgia,0.415,0.253,0.333,Home Win,Home Win
+Italy,Lithuania,0.438,0.22,0.342,Home Win,Home Win
+Italy,Ukraine,0.487,0.177,0.337,Home Win,Home Win
+Italy,Scotland,0.524,0.168,0.309,Home Win,Home Win
+Italy,Romania,0.498,0.175,0.327,Home Win,Home Win
+Italy,Georgia,0.498,0.185,0.318,Home Win,Home Win
+Italy,Montenegro,0.523,0.17,0.307,Home Win,Home Win
+Italy,Netherlands,0.56,0.15,0.29,Home Win,Home Win
+Italy,France,0.513,0.196,0.291,Home Win,Home Win
+Italy,Spain,0.463,0.237,0.3,Home Win,Home Win
+Italy,Cyprus,0.442,0.254,0.304,Home Win,Home Win
+Italy,Bulgaria,0.47,0.245,0.285,Home Win,Home Win
+Italy,Serbia,0.476,0.228,0.295,Home Win,Home Win
+Italy,Paraguay,0.433,0.266,0.301,Home Win,Home Win
+Italy,New Zealand,0.401,0.281,0.318,Home Win,Home Win
+Italy,Estonia,0.426,0.237,0.336,Home Win,Home Win
+Italy,Slovakia,0.456,0.212,0.332,Home Win,Home Win
+Italy,Estonia,0.458,0.193,0.349,Home Win,Home Win
+Italy,Slovenia,0.44,0.192,0.367,Home Win,Home Win
+Italy,Slovenia,0.434,0.195,0.371,Home Win,Home Win
+Italy,Serbia,0.439,0.19,0.371,Home Win,Home Win
+Italy,Croatia,0.445,0.193,0.362,Home Win,Home Win
+Italy,Malta,0.428,0.221,0.351,Home Win,Home Win
+Italy,Denmark,0.457,0.196,0.347,Home Win,Home Win
+Italy,Spain,0.461,0.204,0.335,Home Win,Home Win
+Italy,England,0.403,0.251,0.346,Home Win,Home Win
+Italy,Germany,0.368,0.247,0.385,Draw/ET,Draw/ET
+Italy,Spain,0.342,0.286,0.372,Draw/ET,Draw/ET
+Italy,Bulgaria,0.303,0.314,0.383,Draw/ET,Draw/ET
+Italy,Armenia,0.332,0.314,0.354,Draw/ET,Draw/ET
+Italy,Bulgaria,0.306,0.358,0.336,Away Win,Draw/ET
+Italy,Armenia,0.32,0.338,0.342,Draw/ET,Draw/ET
+Italy,Malta,0.375,0.276,0.35,Home Win,Draw/ET
+Italy,Denmark,0.467,0.239,0.293,Home Win,Home Win
+Italy,Malta,0.502,0.207,0.291,Home Win,Home Win
+Italy,Bulgaria,0.596,0.145,0.259,Home Win,Home Win
+Italy,Norway,0.588,0.127,0.285,Home Win,Home Win
+Italy,Bulgaria,0.559,0.119,0.322,Home Win,Home Win
+Italy,Croatia,0.552,0.118,0.33,Home Win,Home Win
+Italy,Azerbaijan,0.53,0.136,0.335,Home Win,Home Win
+Ivory Coast,Netherlands,0.194,0.299,0.508,Draw/ET,Draw/ET
+Ivory Coast,Portugal,0.181,0.343,0.476,Draw/ET,Away Win
+Ivory Coast,Brazil,0.194,0.354,0.452,Draw/ET,Away Win
+Ivory Coast,Japan,0.172,0.402,0.426,Draw/ET,Away Win
+Ivory Coast,Colombia,0.186,0.371,0.444,Draw/ET,Away Win
+Jamaica,Mexico,0.211,0.426,0.364,Away Win,Away Win
+Jamaica,United States,0.193,0.464,0.343,Away Win,Away Win
+Jamaica,Honduras,0.17,0.462,0.367,Away Win,Away Win
+Jamaica,Mexico,0.186,0.436,0.378,Away Win,Away Win
+Jamaica,Panama,0.192,0.452,0.356,Away Win,Away Win
+Jamaica,United States,0.197,0.455,0.348,Away Win,Away Win
+Jamaica,Honduras,0.189,0.461,0.35,Away Win,Away Win
+Japan,Tunisia,0.3,0.38,0.32,Away Win,Draw/ET
+Japan,Russia,0.389,0.26,0.351,Home Win,Draw/ET
+Japan,Turkey,0.37,0.295,0.335,Home Win,Draw/ET
+Japan,Croatia,0.342,0.312,0.346,Draw/ET,Draw/ET
+Japan,Brazil,0.33,0.324,0.346,Draw/ET,Draw/ET
+Japan,Australia,0.296,0.384,0.32,Away Win,Draw/ET
+Japan,Cameroon,0.296,0.399,0.305,Away Win,Draw/ET
+Japan,Netherlands,0.313,0.385,0.303,Away Win,Draw/ET
+Japan,Denmark,0.257,0.444,0.299,Away Win,Draw/ET
+Japan,Paraguay,0.266,0.432,0.302,Away Win,Draw/ET
+Japan,Colombia,0.273,0.426,0.301,Away Win,Draw/ET
+Japan,Ivory Coast,0.25,0.427,0.323,Away Win,Draw/ET
+Japan,Sweden,0.214,0.484,0.303,Away Win,Away Win
+Japan,Tunisia,0.237,0.46,0.302,Away Win,Draw/ET
+Japan,Netherlands,0.29,0.413,0.298,Away Win,Draw/ET
+Jordan,Argentina,0.242,0.499,0.258,Away Win,Draw/ET
+Jordan,Austria,0.14,0.589,0.271,Away Win,Away Win
+Kazakhstan,Finland,0.082,0.553,0.365,Away Win,Away Win
+Kazakhstan,Belgium,0.106,0.6,0.293,Away Win,Away Win
+Kazakhstan,Azerbaijan,0.113,0.566,0.321,Away Win,Away Win
+Kazakhstan,Portugal,0.147,0.514,0.339,Away Win,Away Win
+Kazakhstan,Serbia,0.124,0.582,0.293,Away Win,Away Win
+Kazakhstan,Armenia,0.124,0.605,0.271,Away Win,Away Win
+Kazakhstan,Azerbaijan,0.138,0.574,0.288,Away Win,Away Win
+Kazakhstan,Belgium,0.167,0.548,0.286,Away Win,Away Win
+Kazakhstan,Portugal,0.17,0.525,0.305,Away Win,Away Win
+Kazakhstan,Finland,0.162,0.553,0.285,Away Win,Away Win
+Kazakhstan,Poland,0.142,0.6,0.258,Away Win,Away Win
+Kazakhstan,Armenia,0.153,0.575,0.272,Away Win,Away Win
+Kazakhstan,Serbia,0.174,0.528,0.298,Away Win,Away Win
+Kazakhstan,Germany,0.155,0.559,0.286,Away Win,Away Win
+Kazakhstan,Azerbaijan,0.116,0.61,0.274,Away Win,Away Win
+Kazakhstan,Austria,0.126,0.591,0.283,Away Win,Away Win
+Kazakhstan,Germany,0.139,0.564,0.297,Away Win,Away Win
+Kazakhstan,Turkey,0.117,0.58,0.304,Away Win,Away Win
+Kazakhstan,Azerbaijan,0.115,0.592,0.293,Away Win,Away Win
+Kazakhstan,Belgium,0.11,0.596,0.294,Away Win,Away Win
+Kazakhstan,Austria,0.114,0.588,0.297,Away Win,Away Win
+Kazakhstan,Sweden,0.142,0.56,0.299,Away Win,Away Win
+Kazakhstan,Austria,0.118,0.61,0.273,Away Win,Away Win
+Kazakhstan,Germany,0.113,0.627,0.26,Away Win,Away Win
+Kazakhstan,Sweden,0.118,0.625,0.256,Away Win,Away Win
+Kazakhstan,Germany,0.117,0.619,0.264,Away Win,Away Win
+Kazakhstan,Iceland,0.091,0.686,0.223,Away Win,Away Win
+Kazakhstan,Turkey,0.087,0.693,0.22,Away Win,Away Win
+Kazakhstan,Netherlands,0.081,0.694,0.225,Away Win,Away Win
+Kazakhstan,Iceland,0.081,0.69,0.229,Away Win,Away Win
+Kazakhstan,Latvia,0.08,0.69,0.23,Away Win,Away Win
+Latvia,Turkey,0.145,0.499,0.356,Away Win,Away Win
+Latvia,Sweden,0.151,0.492,0.357,Away Win,Away Win
+Latvia,Turkey,0.16,0.481,0.359,Away Win,Away Win
+Latvia,Germany,0.158,0.486,0.356,Away Win,Away Win
+Latvia,Netherlands,0.155,0.517,0.328,Away Win,Away Win
+Latvia,Spain,0.143,0.573,0.284,Away Win,Away Win
+Latvia,Denmark,0.131,0.617,0.252,Away Win,Away Win
+Latvia,Liechtenstein,0.126,0.62,0.254,Away Win,Away Win
+Latvia,Liechtenstein,0.162,0.568,0.27,Away Win,Away Win
+Latvia,Spain,0.193,0.534,0.274,Away Win,Away Win
+Latvia,Iceland,0.179,0.572,0.249,Away Win,Away Win
+Latvia,Denmark,0.21,0.529,0.261,Away Win,Away Win
+Latvia,Sweden,0.215,0.501,0.285,Away Win,Away Win
+Latvia,Georgia,0.228,0.46,0.311,Away Win,Draw/ET
+Latvia,Greece,0.269,0.424,0.307,Away Win,Draw/ET
+Latvia,Israel,0.226,0.481,0.293,Away Win,Draw/ET
+Latvia,Greece,0.199,0.515,0.287,Away Win,Away Win
+Latvia,Malta,0.219,0.488,0.293,Away Win,Away Win
+Latvia,Israel,0.239,0.458,0.303,Away Win,Draw/ET
+Latvia,Georgia,0.261,0.436,0.303,Away Win,Draw/ET
+Latvia,Croatia,0.296,0.41,0.294,Away Win,Draw/ET
+Latvia,Greece,0.253,0.463,0.284,Away Win,Draw/ET
+Latvia,Liechtenstein,0.247,0.474,0.279,Away Win,Draw/ET
+Latvia,Bosnia and Herzegovina,0.291,0.424,0.285,Away Win,Draw/ET
+Latvia,Slovakia,0.288,0.414,0.298,Away Win,Draw/ET
+Latvia,Bosnia and Herzegovina,0.248,0.471,0.281,Away Win,Draw/ET
+Latvia,Lithuania,0.233,0.512,0.255,Away Win,Draw/ET
+Latvia,Slovakia,0.236,0.488,0.275,Away Win,Draw/ET
+Latvia,Liechtenstein,0.264,0.446,0.29,Away Win,Draw/ET
+Latvia,Greece,0.312,0.393,0.296,Away Win,Draw/ET
+Latvia,Lithuania,0.249,0.467,0.284,Away Win,Draw/ET
+Latvia,Netherlands,0.268,0.455,0.277,Away Win,Draw/ET
+Latvia,Kazakhstan,0.238,0.489,0.273,Away Win,Draw/ET
+Latvia,Turkey,0.272,0.428,0.3,Away Win,Draw/ET
+Latvia,Iceland,0.243,0.485,0.272,Away Win,Draw/ET
+Liechtenstein,Latvia,0.026,0.651,0.323,Away Win,Away Win
+Liechtenstein,Spain,0.074,0.549,0.377,Away Win,Away Win
+Liechtenstein,Sweden,0.061,0.623,0.316,Away Win,Away Win
+Liechtenstein,Iceland,0.058,0.672,0.27,Away Win,Away Win
+Liechtenstein,Iceland,0.079,0.638,0.283,Away Win,Away Win
+Liechtenstein,Denmark,0.093,0.604,0.303,Away Win,Away Win
+Liechtenstein,Latvia,0.084,0.624,0.292,Away Win,Away Win
+Liechtenstein,Lithuania,0.106,0.611,0.283,Away Win,Away Win
+Liechtenstein,Scotland,0.103,0.63,0.267,Away Win,Away Win
+Liechtenstein,Lithuania,0.115,0.615,0.27,Away Win,Away Win
+Liechtenstein,Spain,0.132,0.574,0.294,Away Win,Away Win
+Liechtenstein,Bosnia and Herzegovina,0.091,0.63,0.279,Away Win,Away Win
+Liechtenstein,Lithuania,0.076,0.656,0.268,Away Win,Away Win
+Liechtenstein,Slovakia,0.092,0.61,0.297,Away Win,Away Win
+Liechtenstein,Latvia,0.09,0.616,0.295,Away Win,Away Win
+Liechtenstein,Latvia,0.087,0.611,0.302,Away Win,Away Win
+Liechtenstein,Slovakia,0.096,0.577,0.327,Away Win,Away Win
+Liechtenstein,Greece,0.095,0.581,0.323,Away Win,Away Win
+Liechtenstein,Lithuania,0.113,0.571,0.316,Away Win,Away Win
+Liechtenstein,Bosnia and Herzegovina,0.13,0.556,0.314,Away Win,Away Win
+Liechtenstein,Greece,0.112,0.629,0.259,Away Win,Away Win
+Lithuania,Iceland,0.085,0.539,0.376,Away Win,Away Win
+Lithuania,Scotland,0.121,0.48,0.399,Away Win,Away Win
+Lithuania,Germany,0.139,0.474,0.387,Away Win,Away Win
+Lithuania,Scotland,0.129,0.492,0.378,Away Win,Away Win
+Lithuania,Scotland,0.135,0.483,0.382,Away Win,Away Win
+Lithuania,Italy,0.144,0.474,0.382,Away Win,Away Win
+Lithuania,France,0.137,0.485,0.378,Away Win,Away Win
+Lithuania,Georgia,0.134,0.507,0.36,Away Win,Away Win
+Lithuania,Italy,0.144,0.49,0.365,Away Win,Away Win
+Lithuania,Ukraine,0.129,0.516,0.355,Away Win,Away Win
+Lithuania,Ukraine,0.141,0.485,0.374,Away Win,Away Win
+Lithuania,Scotland,0.142,0.51,0.348,Away Win,Away Win
+Lithuania,France,0.135,0.531,0.334,Away Win,Away Win
+Lithuania,Georgia,0.131,0.558,0.311,Away Win,Away Win
+Lithuania,Spain,0.163,0.521,0.315,Away Win,Away Win
+Lithuania,Spain,0.133,0.584,0.283,Away Win,Away Win
+Lithuania,Liechtenstein,0.128,0.588,0.284,Away Win,Away Win
+Lithuania,Liechtenstein,0.16,0.553,0.287,Away Win,Away Win
+Lithuania,Scotland,0.196,0.48,0.324,Away Win,Away Win
+Lithuania,Slovakia,0.209,0.454,0.336,Away Win,Away Win
+Lithuania,Greece,0.24,0.402,0.358,Away Win,Draw/ET
+Lithuania,Liechtenstein,0.215,0.423,0.361,Away Win,Draw/ET
+Lithuania,Bosnia and Herzegovina,0.283,0.352,0.365,Draw/ET,Draw/ET
+Lithuania,Greece,0.307,0.321,0.372,Draw/ET,Draw/ET
+Lithuania,Liechtenstein,0.243,0.382,0.375,Away Win,Draw/ET
+Lithuania,Latvia,0.243,0.386,0.37,Away Win,Draw/ET
+Lithuania,Bosnia and Herzegovina,0.256,0.363,0.381,Draw/ET,Draw/ET
+Lithuania,Slovakia,0.24,0.392,0.368,Away Win,Draw/ET
+Lithuania,Latvia,0.258,0.379,0.362,Away Win,Draw/ET
+Luxembourg,Netherlands,0.035,0.602,0.363,Away Win,Away Win
+Luxembourg,Bulgaria,0.025,0.664,0.311,Away Win,Away Win
+Luxembourg,Slovenia,0.03,0.666,0.304,Away Win,Away Win
+Luxembourg,Belarus,0.035,0.649,0.316,Away Win,Away Win
+Luxembourg,Albania,0.043,0.643,0.314,Away Win,Away Win
+Luxembourg,Slovenia,0.048,0.649,0.303,Away Win,Away Win
+Luxembourg,Romania,0.05,0.624,0.326,Away Win,Away Win
+Luxembourg,Romania,0.048,0.662,0.29,Away Win,Away Win
+Luxembourg,Albania,0.049,0.682,0.269,Away Win,Away Win
+Luxembourg,Bulgaria,0.054,0.672,0.274,Away Win,Away Win
+Luxembourg,Belarus,0.051,0.702,0.248,Away Win,Away Win
+Luxembourg,Netherlands,0.051,0.697,0.251,Away Win,Away Win
+Luxembourg,Belarus,0.042,0.743,0.215,Away Win,Away Win
+Luxembourg,France,0.043,0.76,0.197,Away Win,Away Win
+Luxembourg,France,0.047,0.753,0.2,Away Win,Away Win
+Luxembourg,Romania,0.053,0.73,0.218,Away Win,Away Win
+Luxembourg,Albania,0.051,0.729,0.22,Away Win,Away Win
+Luxembourg,Romania,0.062,0.695,0.244,Away Win,Away Win
+Luxembourg,Belarus,0.057,0.703,0.24,Away Win,Away Win
+Luxembourg,Bosnia and Herzegovina,0.068,0.633,0.299,Away Win,Away Win
+Luxembourg,Portugal,0.064,0.646,0.289,Away Win,Away Win
+Luxembourg,Israel,0.063,0.643,0.293,Away Win,Away Win
+Luxembourg,Israel,0.067,0.628,0.305,Away Win,Away Win
+Luxembourg,Azerbaijan,0.068,0.629,0.303,Away Win,Away Win
+Luxembourg,Russia,0.073,0.618,0.309,Away Win,Away Win
+Luxembourg,Azerbaijan,0.071,0.626,0.303,Away Win,Away Win
+Luxembourg,Russia,0.082,0.617,0.302,Away Win,Away Win
+Luxembourg,Portugal,0.08,0.612,0.308,Away Win,Away Win
+Luxembourg,Slovakia,0.08,0.614,0.305,Away Win,Away Win
+Luxembourg,Slovakia,0.084,0.621,0.295,Away Win,Away Win
+Luxembourg,Spain,0.085,0.622,0.293,Away Win,Away Win
+Malta,France,0.107,0.505,0.388,Away Win,Away Win
+Malta,Slovenia,0.053,0.591,0.356,Away Win,Away Win
+Malta,Cyprus,0.066,0.563,0.371,Away Win,Away Win
+Malta,Bosnia and Herzegovina,0.085,0.538,0.376,Away Win,Away Win
+Malta,Turkey,0.093,0.531,0.376,Away Win,Away Win
+Malta,Greece,0.087,0.54,0.373,Away Win,Away Win
+Malta,Turkey,0.085,0.564,0.351,Away Win,Away Win
+Malta,Norway,0.081,0.578,0.34,Away Win,Away Win
+Malta,Norway,0.093,0.586,0.321,Away Win,Away Win
+Malta,Bosnia and Herzegovina,0.088,0.615,0.298,Away Win,Away Win
+Malta,Hungary,0.086,0.631,0.283,Away Win,Away Win
+Malta,Greece,0.084,0.658,0.258,Away Win,Away Win
+Malta,Greece,0.082,0.673,0.245,Away Win,Away Win
+Malta,Croatia,0.081,0.68,0.239,Away Win,Away Win
+Malta,Georgia,0.074,0.696,0.23,Away Win,Away Win
+Malta,Israel,0.085,0.661,0.254,Away Win,Away Win
+Malta,Greece,0.089,0.638,0.273,Away Win,Away Win
+Malta,Latvia,0.08,0.643,0.277,Away Win,Away Win
+Malta,Armenia,0.082,0.616,0.302,Away Win,Away Win
+Malta,Italy,0.095,0.598,0.307,Away Win,Away Win
+Malta,Italy,0.091,0.594,0.315,Away Win,Away Win
+Malta,Denmark,0.093,0.588,0.318,Away Win,Away Win
+Malta,Bulgaria,0.085,0.602,0.313,Away Win,Away Win
+Malta,Bulgaria,0.088,0.61,0.303,Away Win,Away Win
+Malta,Armenia,0.088,0.629,0.283,Away Win,Away Win
+Malta,Denmark,0.092,0.64,0.268,Away Win,Away Win
+Malta,Bulgaria,0.082,0.675,0.243,Away Win,Away Win
+Malta,Azerbaijan,0.094,0.645,0.26,Away Win,Away Win
+Malta,Croatia,0.117,0.616,0.267,Away Win,Away Win
+Malta,Azerbaijan,0.114,0.636,0.249,Away Win,Away Win
+Malta,Italy,0.125,0.611,0.263,Away Win,Away Win
+Malta,Norway,0.12,0.61,0.27,Away Win,Away Win
+Mexico,Italy,0.367,0.251,0.382,Draw/ET,Draw/ET
+Mexico,United States,0.279,0.364,0.357,Away Win,Draw/ET
+Mexico,Croatia,0.278,0.344,0.378,Draw/ET,Draw/ET
+Mexico,Angola,0.28,0.348,0.372,Draw/ET,Draw/ET
+Mexico,Argentina,0.32,0.299,0.381,Draw/ET,Draw/ET
+Mexico,Portugal,0.306,0.302,0.392,Draw/ET,Draw/ET
+Mexico,Uruguay,0.297,0.31,0.392,Draw/ET,Draw/ET
+Mexico,South Africa,0.285,0.33,0.384,Draw/ET,Draw/ET
+Mexico,France,0.321,0.29,0.389,Draw/ET,Draw/ET
+Mexico,Argentina,0.336,0.29,0.374,Draw/ET,Draw/ET
+Mexico,Jamaica,0.321,0.293,0.385,Draw/ET,Draw/ET
+Mexico,United States,0.308,0.299,0.393,Draw/ET,Draw/ET
+Mexico,Honduras,0.301,0.291,0.408,Draw/ET,Draw/ET
+Mexico,Panama,0.319,0.284,0.397,Draw/ET,Draw/ET
+Mexico,Honduras,0.328,0.266,0.407,Draw/ET,Draw/ET
+Mexico,Jamaica,0.324,0.284,0.392,Draw/ET,Draw/ET
+Mexico,Panama,0.336,0.264,0.4,Draw/ET,Draw/ET
+Mexico,United States,0.355,0.25,0.395,Draw/ET,Draw/ET
+Mexico,Cameroon,0.33,0.278,0.392,Draw/ET,Draw/ET
+Mexico,Brazil,0.38,0.265,0.355,Home Win,Draw/ET
+Mexico,Croatia,0.355,0.285,0.361,Draw/ET,Draw/ET
+Mexico,Netherlands,0.361,0.289,0.35,Home Win,Draw/ET
+Mexico,Honduras,0.331,0.302,0.367,Draw/ET,Draw/ET
+Mexico,South Africa,0.259,0.341,0.4,Draw/ET,Draw/ET
+Mexico,South Korea,0.275,0.308,0.417,Draw/ET,Draw/ET
+Mexico,Czechia,0.32,0.258,0.422,Draw/ET,Draw/ET
+Montenegro,Wales,0.134,0.522,0.344,Away Win,Away Win
+Montenegro,Switzerland,0.246,0.384,0.371,Away Win,Draw/ET
+Montenegro,England,0.265,0.411,0.325,Away Win,Draw/ET
+Montenegro,Bulgaria,0.242,0.444,0.313,Away Win,Draw/ET
+Montenegro,England,0.258,0.414,0.328,Away Win,Draw/ET
+Montenegro,Wales,0.245,0.425,0.331,Away Win,Draw/ET
+Montenegro,Switzerland,0.266,0.395,0.339,Away Win,Draw/ET
+Montenegro,Poland,0.294,0.388,0.318,Away Win,Draw/ET
+Montenegro,Ukraine,0.277,0.413,0.31,Away Win,Draw/ET
+Morocco,Haiti,0.235,0.394,0.371,Away Win,Draw/ET
+Morocco,Brazil,0.275,0.357,0.367,Draw/ET,Draw/ET
+Morocco,Scotland,0.29,0.355,0.355,Away Win,Draw/ET
+Netherlands,Austria,0.646,0.147,0.207,Home Win,Home Win
+Netherlands,Austria,0.62,0.163,0.218,Home Win,Home Win
+Netherlands,Scotland,0.603,0.171,0.226,Home Win,Home Win
+Netherlands,Scotland,0.611,0.176,0.213,Home Win,Home Win
+Netherlands,Latvia,0.589,0.179,0.232,Home Win,Home Win
+Netherlands,Germany,0.588,0.151,0.262,Home Win,Home Win
+Netherlands,Sweden,0.554,0.166,0.28,Home Win,Home Win
+Netherlands,Portugal,0.507,0.175,0.318,Home Win,Home Win
+Netherlands,Belarus,0.47,0.201,0.329,Home Win,Home Win
+Netherlands,Albania,0.483,0.194,0.323,Home Win,Home Win
+Netherlands,Ivory Coast,0.476,0.171,0.353,Home Win,Home Win
+Netherlands,Argentina,0.48,0.178,0.341,Home Win,Home Win
+Netherlands,Luxembourg,0.45,0.22,0.33,Home Win,Home Win
+Netherlands,Bulgaria,0.551,0.166,0.283,Home Win,Home Win
+Netherlands,Portugal,0.576,0.163,0.261,Home Win,Home Win
+Netherlands,Romania,0.567,0.147,0.285,Home Win,Home Win
+Netherlands,Bulgaria,0.523,0.165,0.312,Home Win,Home Win
+Netherlands,Slovenia,0.513,0.192,0.296,Home Win,Home Win
+Netherlands,Luxembourg,0.524,0.172,0.304,Home Win,Home Win
+Netherlands,Slovenia,0.593,0.116,0.291,Home Win,Home Win
+Netherlands,Albania,0.529,0.137,0.333,Home Win,Home Win
+Netherlands,Romania,0.535,0.118,0.347,Home Win,Home Win
+Netherlands,Belarus,0.547,0.125,0.328,Home Win,Home Win
+Netherlands,Italy,0.584,0.108,0.308,Home Win,Home Win
+Netherlands,France,0.56,0.111,0.329,Home Win,Home Win
+Netherlands,Romania,0.536,0.129,0.335,Home Win,Home Win
+Netherlands,Russia,0.473,0.181,0.346,Home Win,Home Win
+Netherlands,Iceland,0.443,0.203,0.354,Home Win,Home Win
+Netherlands,Norway,0.469,0.198,0.333,Home Win,Home Win
+Netherlands,Scotland,0.498,0.185,0.316,Home Win,Home Win
+Netherlands,Norway,0.497,0.188,0.315,Home Win,Home Win
+Netherlands,Scotland,0.516,0.172,0.311,Home Win,Home Win
+Netherlands,Sweden,0.539,0.155,0.306,Home Win,Home Win
+Netherlands,Denmark,0.564,0.154,0.283,Home Win,Home Win
+Netherlands,Japan,0.592,0.138,0.27,Home Win,Home Win
+Netherlands,Slovakia,0.565,0.16,0.274,Home Win,Home Win
+Netherlands,Brazil,0.575,0.146,0.279,Home Win,Home Win
+Netherlands,Spain,0.539,0.168,0.293,Home Win,Home Win
+Netherlands,Cameroon,0.507,0.195,0.298,Home Win,Home Win
+Netherlands,Uruguay,0.518,0.188,0.294,Home Win,Home Win
+Netherlands,Hungary,0.506,0.191,0.303,Home Win,Home Win
+Netherlands,Hungary,0.523,0.196,0.281,Home Win,Home Win
+Netherlands,Finland,0.546,0.196,0.259,Home Win,Home Win
+Netherlands,Sweden,0.554,0.192,0.255,Home Win,Home Win
+Netherlands,Denmark,0.572,0.168,0.26,Home Win,Home Win
+Netherlands,Germany,0.582,0.144,0.274,Home Win,Home Win
+Netherlands,Turkey,0.532,0.172,0.297,Home Win,Home Win
+Netherlands,Andorra,0.549,0.165,0.286,Home Win,Home Win
+Netherlands,Portugal,0.6,0.128,0.271,Home Win,Home Win
+Netherlands,Hungary,0.564,0.144,0.292,Home Win,Home Win
+Netherlands,Romania,0.56,0.154,0.286,Home Win,Home Win
+Netherlands,Estonia,0.581,0.155,0.263,Home Win,Home Win
+Netherlands,Romania,0.629,0.143,0.228,Home Win,Home Win
+Netherlands,Hungary,0.667,0.13,0.203,Home Win,Home Win
+Netherlands,Estonia,0.67,0.126,0.204,Home Win,Home Win
+Netherlands,Andorra,0.61,0.152,0.238,Home Win,Home Win
+Netherlands,Turkey,0.676,0.102,0.222,Home Win,Home Win
+Netherlands,Chile,0.667,0.105,0.228,Home Win,Home Win
+Netherlands,Mexico,0.633,0.112,0.255,Home Win,Home Win
+Netherlands,Argentina,0.596,0.131,0.273,Home Win,Home Win
+Netherlands,Spain,0.556,0.143,0.301,Home Win,Home Win
+Netherlands,Australia,0.529,0.155,0.316,Home Win,Home Win
+Netherlands,Brazil,0.524,0.163,0.313,Home Win,Home Win
+Netherlands,Turkey,0.437,0.235,0.328,Home Win,Home Win
+Netherlands,Iceland,0.414,0.239,0.348,Home Win,Home Win
+Netherlands,Latvia,0.42,0.225,0.355,Home Win,Home Win
+Netherlands,Turkey,0.444,0.192,0.364,Home Win,Home Win
+Netherlands,Kazakhstan,0.455,0.183,0.362,Home Win,Home Win
+Netherlands,Sweden,0.538,0.191,0.271,Home Win,Home Win
+Netherlands,Japan,0.486,0.263,0.25,Home Win,Home Win
+Netherlands,Tunisia,0.467,0.271,0.262,Home Win,Home Win
+New Zealand,Italy,0.265,0.395,0.34,Away Win,Draw/ET
+New Zealand,Paraguay,0.225,0.514,0.26,Away Win,Away Win
+New Zealand,Belgium,0.218,0.525,0.256,Away Win,Away Win
+New Zealand,Egypt,0.175,0.587,0.238,Away Win,Away Win
+Nigeria,Argentina,0.315,0.292,0.394,Draw/ET,Draw/ET
+Nigeria,France,0.208,0.46,0.332,Away Win,Away Win
+Norway,Bosnia and Herzegovina,0.25,0.398,0.352,Away Win,Draw/ET
+Norway,Romania,0.376,0.301,0.323,Home Win,Draw/ET
+Norway,Spain,0.345,0.321,0.335,Home Win,Draw/ET
+Norway,Bosnia and Herzegovina,0.286,0.354,0.36,Draw/ET,Draw/ET
+Norway,Spain,0.304,0.334,0.362,Draw/ET,Draw/ET
+Norway,Greece,0.278,0.355,0.368,Draw/ET,Draw/ET
+Norway,Bosnia and Herzegovina,0.274,0.355,0.371,Draw/ET,Draw/ET
+Norway,Malta,0.301,0.311,0.387,Draw/ET,Draw/ET
+Norway,Hungary,0.327,0.28,0.393,Draw/ET,Draw/ET
+Norway,Greece,0.353,0.257,0.39,Draw/ET,Draw/ET
+Norway,Turkey,0.379,0.232,0.389,Draw/ET,Draw/ET
+Norway,Turkey,0.365,0.238,0.397,Draw/ET,Draw/ET
+Norway,Bosnia and Herzegovina,0.399,0.232,0.368,Home Win,Home Win
+Norway,Malta,0.445,0.216,0.339,Home Win,Home Win
+Norway,Netherlands,0.482,0.2,0.318,Home Win,Home Win
+Norway,Scotland,0.389,0.258,0.353,Home Win,Draw/ET
+Norway,Scotland,0.36,0.265,0.375,Draw/ET,Draw/ET
+Norway,Netherlands,0.378,0.261,0.361,Home Win,Draw/ET
+Norway,Portugal,0.353,0.293,0.354,Draw/ET,Draw/ET
+Norway,Denmark,0.35,0.291,0.359,Draw/ET,Draw/ET
+Norway,Iceland,0.325,0.302,0.374,Draw/ET,Draw/ET
+Norway,Cyprus,0.302,0.319,0.378,Draw/ET,Draw/ET
+Norway,Portugal,0.361,0.275,0.364,Draw/ET,Draw/ET
+Norway,Denmark,0.361,0.309,0.33,Home Win,Draw/ET
+Norway,Slovenia,0.353,0.321,0.327,Home Win,Draw/ET
+Norway,Iceland,0.395,0.275,0.33,Home Win,Draw/ET
+Norway,Switzerland,0.421,0.242,0.337,Home Win,Home Win
+Norway,Cyprus,0.416,0.254,0.33,Home Win,Home Win
+Norway,Albania,0.417,0.256,0.327,Home Win,Home Win
+Norway,Cyprus,0.397,0.272,0.331,Home Win,Home Win
+Norway,Switzerland,0.427,0.223,0.35,Home Win,Home Win
+Norway,Iceland,0.404,0.243,0.353,Home Win,Home Win
+Norway,Slovenia,0.407,0.244,0.349,Home Win,Home Win
+Norway,Azerbaijan,0.374,0.268,0.358,Home Win,Home Win
+Norway,Azerbaijan,0.388,0.239,0.373,Home Win,Home Win
+Norway,Croatia,0.375,0.243,0.382,Draw/ET,Home Win
+Norway,Malta,0.36,0.264,0.376,Draw/ET,Draw/ET
+Norway,Croatia,0.371,0.243,0.386,Draw/ET,Home Win
+Norway,Bulgaria,0.37,0.239,0.391,Draw/ET,Home Win
+Norway,Italy,0.364,0.237,0.399,Draw/ET,Draw/ET
+Norway,Senegal,0.398,0.249,0.353,Home Win,Home Win
+Norway,France,0.423,0.23,0.347,Home Win,Home Win
+Norway,Iraq,0.356,0.293,0.351,Home Win,Draw/ET
+Panama,Mexico,0.417,0.369,0.214,Home Win,Draw/ET
+Panama,Jamaica,0.357,0.372,0.271,Away Win,Draw/ET
+Panama,United States,0.378,0.305,0.317,Home Win,Draw/ET
+Panama,Jamaica,0.345,0.332,0.322,Home Win,Draw/ET
+Panama,United States,0.363,0.312,0.325,Home Win,Draw/ET
+Panama,Honduras,0.338,0.333,0.329,Home Win,Draw/ET
+Panama,Mexico,0.34,0.326,0.334,Home Win,Draw/ET
+Panama,Croatia,0.216,0.413,0.371,Away Win,Draw/ET
+Panama,England,0.209,0.443,0.348,Away Win,Draw/ET
+Panama,Ghana,0.173,0.501,0.326,Away Win,Away Win
+Paraguay,Spain,0.359,0.289,0.352,Home Win,Draw/ET
+Paraguay,Germany,0.253,0.396,0.351,Away Win,Draw/ET
+Paraguay,Slovenia,0.244,0.412,0.344,Away Win,Draw/ET
+Paraguay,England,0.273,0.39,0.336,Away Win,Draw/ET
+Paraguay,Sweden,0.253,0.4,0.347,Away Win,Draw/ET
+Paraguay,Uruguay,0.247,0.416,0.336,Away Win,Draw/ET
+Paraguay,Ecuador,0.255,0.404,0.341,Away Win,Draw/ET
+Paraguay,Peru,0.267,0.403,0.33,Away Win,Draw/ET
+Paraguay,Chile,0.301,0.352,0.347,Away Win,Draw/ET
+Paraguay,Brazil,0.324,0.344,0.332,Away Win,Draw/ET
+Paraguay,Venezuela,0.293,0.359,0.348,Away Win,Draw/ET
+Paraguay,Peru,0.332,0.321,0.347,Draw/ET,Draw/ET
+Paraguay,Argentina,0.364,0.28,0.356,Home Win,Draw/ET
+Paraguay,Colombia,0.351,0.294,0.355,Draw/ET,Draw/ET
+Paraguay,Argentina,0.342,0.299,0.359,Draw/ET,Draw/ET
+Paraguay,Uruguay,0.32,0.33,0.349,Draw/ET,Draw/ET
+Paraguay,Ecuador,0.299,0.327,0.374,Draw/ET,Draw/ET
+Paraguay,Brazil,0.329,0.316,0.356,Draw/ET,Draw/ET
+Paraguay,New Zealand,0.28,0.38,0.34,Away Win,Draw/ET
+Paraguay,Japan,0.277,0.367,0.356,Away Win,Draw/ET
+Paraguay,Spain,0.29,0.348,0.363,Draw/ET,Draw/ET
+Paraguay,Italy,0.25,0.382,0.369,Away Win,Draw/ET
+Paraguay,Slovakia,0.255,0.386,0.359,Away Win,Draw/ET
+Paraguay,Uruguay,0.277,0.364,0.36,Away Win,Draw/ET
+Paraguay,Ecuador,0.254,0.376,0.37,Away Win,Draw/ET
+Paraguay,Peru,0.289,0.323,0.388,Draw/ET,Draw/ET
+Paraguay,Chile,0.286,0.356,0.358,Draw/ET,Draw/ET
+Paraguay,Venezuela,0.272,0.392,0.337,Away Win,Draw/ET
+Paraguay,Peru,0.309,0.358,0.332,Away Win,Draw/ET
+Paraguay,Bolivia,0.322,0.339,0.339,Away Win,Draw/ET
+Paraguay,Argentina,0.329,0.338,0.332,Away Win,Draw/ET
+Paraguay,Colombia,0.334,0.341,0.325,Away Win,Draw/ET
+Paraguay,Chile,0.328,0.352,0.32,Away Win,Draw/ET
+Paraguay,Bolivia,0.299,0.371,0.33,Away Win,Draw/ET
+Paraguay,Argentina,0.334,0.326,0.341,Draw/ET,Draw/ET
+Paraguay,Colombia,0.291,0.361,0.348,Away Win,Draw/ET
+Paraguay,Uruguay,0.265,0.382,0.354,Away Win,Draw/ET
+Paraguay,Ecuador,0.232,0.419,0.349,Away Win,Draw/ET
+Paraguay,Venezuela,0.235,0.424,0.341,Away Win,Draw/ET
+Paraguay,Argentina,0.241,0.44,0.319,Away Win,Draw/ET
+Paraguay,Bolivia,0.234,0.442,0.324,Away Win,Draw/ET
+Paraguay,Venezuela,0.225,0.432,0.343,Away Win,Draw/ET
+Paraguay,Peru,0.268,0.393,0.339,Away Win,Draw/ET
+Paraguay,Australia,0.221,0.441,0.338,Away Win,Away Win
+Peru,Brazil,0.236,0.474,0.29,Away Win,Draw/ET
+Peru,Chile,0.159,0.543,0.298,Away Win,Away Win
+Peru,Ecuador,0.18,0.496,0.323,Away Win,Away Win
+Peru,Colombia,0.201,0.475,0.324,Away Win,Away Win
+Peru,Venezuela,0.209,0.462,0.329,Away Win,Away Win
+Peru,Argentina,0.223,0.425,0.352,Away Win,Draw/ET
+Peru,Uruguay,0.21,0.428,0.361,Away Win,Away Win
+Peru,Paraguay,0.198,0.45,0.353,Away Win,Away Win
+Peru,Paraguay,0.215,0.428,0.356,Away Win,Draw/ET
+Peru,Chile,0.218,0.416,0.365,Away Win,Draw/ET
+Peru,Ecuador,0.203,0.445,0.353,Away Win,Away Win
+Peru,Colombia,0.204,0.448,0.348,Away Win,Away Win
+Peru,Venezuela,0.201,0.461,0.338,Away Win,Away Win
+Peru,Argentina,0.23,0.432,0.338,Away Win,Draw/ET
+Peru,Uruguay,0.239,0.4,0.361,Away Win,Draw/ET
+Peru,Bolivia,0.234,0.408,0.358,Away Win,Draw/ET
+Peru,Paraguay,0.261,0.392,0.347,Away Win,Draw/ET
+Peru,Chile,0.278,0.357,0.365,Draw/ET,Draw/ET
+Peru,Ecuador,0.271,0.351,0.378,Draw/ET,Draw/ET
+Peru,Uruguay,0.269,0.354,0.377,Draw/ET,Draw/ET
+Peru,Bolivia,0.247,0.382,0.371,Away Win,Draw/ET
+Peru,Colombia,0.27,0.362,0.368,Draw/ET,Draw/ET
+Peru,Venezuela,0.269,0.341,0.39,Draw/ET,Draw/ET
+Peru,Argentina,0.258,0.379,0.363,Away Win,Draw/ET
+Peru,Chile,0.24,0.406,0.354,Away Win,Draw/ET
+Peru,Paraguay,0.231,0.422,0.346,Away Win,Draw/ET
+Peru,Colombia,0.242,0.411,0.346,Away Win,Draw/ET
+Peru,Brazil,0.239,0.41,0.35,Away Win,Draw/ET
+Poland,United States,0.533,0.166,0.301,Home Win,Home Win
+Poland,South Korea,0.43,0.269,0.301,Home Win,Home Win
+Poland,Portugal,0.378,0.318,0.304,Home Win,Draw/ET
+Poland,England,0.301,0.367,0.332,Away Win,Draw/ET
+Poland,Finland,0.281,0.404,0.315,Away Win,Draw/ET
+Poland,Portugal,0.305,0.372,0.322,Away Win,Draw/ET
+Poland,Ecuador,0.3,0.36,0.341,Away Win,Draw/ET
+Poland,Kazakhstan,0.277,0.381,0.342,Away Win,Draw/ET
+Poland,Belgium,0.324,0.331,0.345,Draw/ET,Draw/ET
+Poland,Germany,0.343,0.308,0.349,Draw/ET,Draw/ET
+Poland,Azerbaijan,0.377,0.303,0.32,Home Win,Draw/ET
+Poland,Armenia,0.439,0.237,0.325,Home Win,Home Win
+Poland,Kazakhstan,0.447,0.213,0.339,Home Win,Home Win
+Poland,Belgium,0.499,0.183,0.318,Home Win,Home Win
+Poland,Azerbaijan,0.512,0.182,0.306,Home Win,Home Win
+Poland,Armenia,0.501,0.182,0.317,Home Win,Home Win
+Poland,Portugal,0.514,0.166,0.321,Home Win,Home Win
+Poland,Finland,0.505,0.161,0.334,Home Win,Home Win
+Poland,Serbia,0.471,0.184,0.344,Home Win,Home Win
+Poland,Croatia,0.451,0.227,0.322,Home Win,Home Win
+Poland,Germany,0.389,0.27,0.34,Home Win,Draw/ET
+Poland,Austria,0.343,0.29,0.366,Draw/ET,Draw/ET
+Poland,Greece,0.319,0.313,0.368,Draw/ET,Draw/ET
+Poland,Russia,0.283,0.349,0.368,Draw/ET,Draw/ET
+Poland,England,0.277,0.33,0.393,Draw/ET,Draw/ET
+Poland,Montenegro,0.248,0.346,0.406,Draw/ET,Draw/ET
+Poland,Ukraine,0.25,0.323,0.427,Draw/ET,Draw/ET
+Poland,Ukraine,0.248,0.332,0.42,Draw/ET,Draw/ET
+Poland,England,0.255,0.323,0.422,Draw/ET,Draw/ET
+Poland,Germany,0.22,0.377,0.403,Draw/ET,Draw/ET
+Poland,Scotland,0.204,0.403,0.392,Away Win,Away Win
+Portugal,United States,0.579,0.18,0.24,Home Win,Home Win
+Portugal,South Korea,0.494,0.241,0.265,Home Win,Home Win
+Portugal,Greece,0.49,0.232,0.278,Home Win,Home Win
+Portugal,England,0.429,0.237,0.334,Home Win,Home Win
+Portugal,Netherlands,0.385,0.227,0.388,Draw/ET,Home Win
+Portugal,Russia,0.371,0.231,0.399,Draw/ET,Draw/ET
+Portugal,Spain,0.376,0.228,0.396,Draw/ET,Draw/ET
+Portugal,Azerbaijan,0.332,0.237,0.431,Draw/ET,Draw/ET
+Portugal,Kazakhstan,0.376,0.209,0.415,Draw/ET,Home Win
+Portugal,Mexico,0.401,0.173,0.426,Draw/ET,Home Win
+Portugal,Netherlands,0.426,0.179,0.395,Home Win,Home Win
+Portugal,France,0.447,0.207,0.347,Home Win,Home Win
+Portugal,Finland,0.439,0.212,0.349,Home Win,Home Win
+Portugal,Poland,0.455,0.208,0.337,Home Win,Home Win
+Portugal,Angola,0.474,0.219,0.307,Home Win,Home Win
+Portugal,England,0.443,0.217,0.34,Home Win,Home Win
+Portugal,Germany,0.376,0.262,0.363,Home Win,Draw/ET
+Portugal,Belgium,0.364,0.256,0.381,Draw/ET,Draw/ET
+Portugal,Poland,0.38,0.2,0.42,Draw/ET,Home Win
+Portugal,Serbia,0.399,0.197,0.404,Draw/ET,Home Win
+Portugal,Armenia,0.382,0.21,0.409,Draw/ET,Home Win
+Portugal,Finland,0.409,0.173,0.418,Draw/ET,Home Win
+Portugal,Serbia,0.389,0.177,0.434,Draw/ET,Home Win
+Portugal,Belgium,0.411,0.179,0.41,Home Win,Home Win
+Portugal,Armenia,0.44,0.173,0.387,Home Win,Home Win
+Portugal,Azerbaijan,0.458,0.185,0.357,Home Win,Home Win
+Portugal,Kazakhstan,0.492,0.149,0.359,Home Win,Home Win
+Portugal,Turkey,0.523,0.125,0.352,Home Win,Home Win
+Portugal,Germany,0.485,0.143,0.372,Home Win,Home Win
+Portugal,Switzerland,0.459,0.163,0.378,Home Win,Home Win
+Portugal,Cyprus,0.454,0.173,0.373,Home Win,Home Win
+Portugal,Brazil,0.448,0.166,0.386,Home Win,Home Win
+Portugal,Norway,0.393,0.205,0.403,Draw/ET,Home Win
+Portugal,Ivory Coast,0.347,0.245,0.408,Draw/ET,Draw/ET
+Portugal,Spain,0.318,0.278,0.404,Draw/ET,Draw/ET
+Portugal,Norway,0.292,0.325,0.383,Draw/ET,Draw/ET
+Portugal,Iceland,0.309,0.307,0.384,Draw/ET,Draw/ET
+Portugal,Bosnia and Herzegovina,0.347,0.275,0.377,Draw/ET,Draw/ET
+Portugal,Cyprus,0.351,0.289,0.359,Draw/ET,Draw/ET
+Portugal,Denmark,0.41,0.23,0.36,Home Win,Home Win
+Portugal,Bosnia and Herzegovina,0.425,0.227,0.348,Home Win,Home Win
+Portugal,Netherlands,0.425,0.215,0.36,Home Win,Home Win
+Portugal,Spain,0.429,0.19,0.381,Home Win,Home Win
+Portugal,Azerbaijan,0.406,0.225,0.369,Home Win,Home Win
+Portugal,Germany,0.404,0.193,0.403,Home Win,Home Win
+Portugal,Denmark,0.359,0.208,0.433,Draw/ET,Draw/ET
+Portugal,Luxembourg,0.333,0.229,0.438,Draw/ET,Draw/ET
+Portugal,Russia,0.386,0.191,0.423,Draw/ET,Home Win
+Portugal,Russia,0.373,0.2,0.427,Draw/ET,Home Win
+Portugal,Israel,0.395,0.192,0.413,Draw/ET,Home Win
+Portugal,Luxembourg,0.429,0.154,0.417,Home Win,Home Win
+Portugal,Sweden,0.458,0.158,0.384,Home Win,Home Win
+Portugal,Israel,0.471,0.148,0.381,Home Win,Home Win
+Portugal,Azerbaijan,0.487,0.145,0.368,Home Win,Home Win
+Portugal,Sweden,0.456,0.154,0.39,Home Win,Home Win
+Portugal,Armenia,0.458,0.16,0.381,Home Win,Home Win
+Portugal,Ghana,0.484,0.148,0.368,Home Win,Home Win
+Portugal,Germany,0.495,0.154,0.351,Home Win,Home Win
+Portugal,United States,0.395,0.215,0.389,Home Win,Home Win
+Portugal,Serbia,0.406,0.219,0.376,Home Win,Home Win
+Portugal,Albania,0.405,0.219,0.377,Home Win,Home Win
+Portugal,Serbia,0.393,0.232,0.375,Home Win,Home Win
+Portugal,Uzbekistan,0.523,0.182,0.295,Home Win,Home Win
+Portugal,Colombia,0.541,0.163,0.296,Home Win,Home Win
+Qatar,Switzerland,0.178,0.47,0.352,Away Win,Away Win
+Qatar,Bosnia and Herzegovina,0.154,0.54,0.307,Away Win,Away Win
+Qatar,Canada,0.161,0.528,0.311,Away Win,Away Win
+Romania,Luxembourg,0.338,0.287,0.375,Draw/ET,Draw/ET
+Romania,Bulgaria,0.636,0.157,0.207,Home Win,Home Win
+Romania,Belarus,0.563,0.193,0.245,Home Win,Home Win
+Romania,Albania,0.559,0.195,0.246,Home Win,Home Win
+Romania,Luxembourg,0.565,0.189,0.246,Home Win,Home Win
+Romania,Slovenia,0.627,0.138,0.234,Home Win,Home Win
+Romania,Netherlands,0.617,0.135,0.247,Home Win,Home Win
+Romania,Albania,0.609,0.14,0.252,Home Win,Home Win
+Romania,Netherlands,0.569,0.151,0.28,Home Win,Home Win
+Romania,Slovenia,0.547,0.159,0.294,Home Win,Home Win
+Romania,Belarus,0.549,0.147,0.305,Home Win,Home Win
+Romania,Luxembourg,0.562,0.142,0.297,Home Win,Home Win
+Romania,Bulgaria,0.558,0.142,0.3,Home Win,Home Win
+Romania,France,0.539,0.16,0.301,Home Win,Home Win
+Romania,France,0.538,0.165,0.297,Home Win,Home Win
+Romania,Italy,0.478,0.195,0.326,Home Win,Home Win
+Romania,Netherlands,0.473,0.193,0.334,Home Win,Home Win
+Romania,Luxembourg,0.422,0.24,0.338,Home Win,Home Win
+Romania,Bosnia and Herzegovina,0.433,0.229,0.338,Home Win,Home Win
+Romania,France,0.357,0.305,0.338,Home Win,Draw/ET
+Romania,Belarus,0.332,0.323,0.346,Draw/ET,Draw/ET
+Romania,Bosnia and Herzegovina,0.345,0.309,0.346,Draw/ET,Draw/ET
+Romania,Luxembourg,0.356,0.314,0.33,Home Win,Draw/ET
+Romania,Albania,0.431,0.27,0.299,Home Win,Home Win
+Romania,Andorra,0.467,0.241,0.292,Home Win,Home Win
+Romania,Netherlands,0.481,0.222,0.297,Home Win,Home Win
+Romania,Estonia,0.427,0.252,0.321,Home Win,Home Win
+Romania,Turkey,0.457,0.23,0.313,Home Win,Home Win
+Romania,Hungary,0.449,0.233,0.318,Home Win,Home Win
+Romania,Turkey,0.454,0.216,0.33,Home Win,Home Win
+Romania,Estonia,0.381,0.254,0.365,Home Win,Home Win
+Romania,Greece,0.388,0.242,0.37,Home Win,Home Win
+Romania,Hungary,0.304,0.305,0.39,Draw/ET,Draw/ET
+Romania,Netherlands,0.348,0.271,0.381,Draw/ET,Draw/ET
+Romania,Andorra,0.299,0.303,0.398,Draw/ET,Draw/ET
+Romania,Greece,0.371,0.242,0.386,Draw/ET,Draw/ET
+Russia,Tunisia,0.633,0.163,0.204,Home Win,Home Win
+Russia,Belgium,0.55,0.166,0.284,Home Win,Home Win
+Russia,Japan,0.471,0.226,0.303,Home Win,Home Win
+Russia,Switzerland,0.423,0.24,0.337,Home Win,Home Win
+Russia,Wales,0.419,0.256,0.326,Home Win,Home Win
+Russia,Albania,0.416,0.255,0.329,Home Win,Home Win
+Russia,Switzerland,0.423,0.248,0.329,Home Win,Home Win
+Russia,Wales,0.383,0.269,0.349,Home Win,Draw/ET
+Russia,Portugal,0.376,0.285,0.339,Home Win,Draw/ET
+Russia,Greece,0.362,0.296,0.342,Home Win,Draw/ET
+Russia,Spain,0.354,0.305,0.341,Home Win,Draw/ET
+Russia,Croatia,0.325,0.327,0.349,Draw/ET,Draw/ET
+Russia,Israel,0.303,0.344,0.353,Draw/ET,Draw/ET
+Russia,Estonia,0.285,0.348,0.367,Draw/ET,Draw/ET
+Russia,Andorra,0.308,0.304,0.389,Draw/ET,Draw/ET
+Russia,England,0.365,0.248,0.388,Draw/ET,Draw/ET
+Russia,Estonia,0.365,0.232,0.403,Draw/ET,Draw/ET
+Russia,Croatia,0.418,0.198,0.384,Home Win,Home Win
+Russia,England,0.433,0.193,0.374,Home Win,Home Win
+Russia,Israel,0.425,0.203,0.371,Home Win,Home Win
+Russia,Andorra,0.426,0.202,0.372,Home Win,Home Win
+Russia,Sweden,0.464,0.183,0.353,Home Win,Home Win
+Russia,Wales,0.404,0.232,0.364,Home Win,Home Win
+Russia,Spain,0.441,0.213,0.347,Home Win,Home Win
+Russia,Greece,0.384,0.274,0.343,Home Win,Home Win
+Russia,Netherlands,0.393,0.247,0.36,Home Win,Home Win
+Russia,Germany,0.404,0.243,0.352,Home Win,Home Win
+Russia,Slovakia,0.396,0.262,0.341,Home Win,Home Win
+Russia,Armenia,0.339,0.309,0.352,Draw/ET,Draw/ET
+Russia,Andorra,0.369,0.301,0.331,Home Win,Draw/ET
+Russia,Armenia,0.437,0.262,0.301,Home Win,Home Win
+Russia,Slovakia,0.489,0.213,0.298,Home Win,Home Win
+Russia,Portugal,0.499,0.205,0.297,Home Win,Home Win
+Russia,Azerbaijan,0.505,0.201,0.294,Home Win,Home Win
+Russia,Poland,0.553,0.161,0.287,Home Win,Home Win
+Russia,Greece,0.56,0.176,0.265,Home Win,Home Win
+Russia,Israel,0.502,0.175,0.323,Home Win,Home Win
+Russia,Luxembourg,0.439,0.217,0.344,Home Win,Home Win
+Russia,Israel,0.476,0.197,0.328,Home Win,Home Win
+Russia,Portugal,0.481,0.199,0.32,Home Win,Home Win
+Russia,Luxembourg,0.479,0.197,0.324,Home Win,Home Win
+Russia,Azerbaijan,0.509,0.191,0.3,Home Win,Home Win
+Saudi Arabia,Ukraine,0.121,0.715,0.164,Away Win,Away Win
+Saudi Arabia,Spain,0.131,0.707,0.163,Away Win,Away Win
+Saudi Arabia,Tunisia,0.121,0.71,0.168,Away Win,Away Win
+Saudi Arabia,Uruguay,0.189,0.444,0.367,Away Win,Away Win
+Saudi Arabia,Spain,0.183,0.505,0.311,Away Win,Away Win
+Scotland,Germany,0.392,0.296,0.312,Home Win,Draw/ET
+Scotland,Lithuania,0.289,0.363,0.348,Away Win,Draw/ET
+Scotland,Netherlands,0.358,0.305,0.337,Home Win,Draw/ET
+Scotland,Lithuania,0.302,0.349,0.35,Draw/ET,Draw/ET
+Scotland,Germany,0.334,0.316,0.35,Draw/ET,Draw/ET
+Scotland,Netherlands,0.308,0.335,0.357,Draw/ET,Draw/ET
+Scotland,Italy,0.272,0.355,0.373,Draw/ET,Draw/ET
+Scotland,Belarus,0.239,0.384,0.377,Away Win,Draw/ET
+Scotland,France,0.251,0.369,0.38,Draw/ET,Draw/ET
+Scotland,Lithuania,0.212,0.423,0.366,Away Win,Away Win
+Scotland,Ukraine,0.249,0.389,0.361,Away Win,Draw/ET
+Scotland,Georgia,0.218,0.449,0.332,Away Win,Draw/ET
+Scotland,Lithuania,0.252,0.414,0.333,Away Win,Draw/ET
+Scotland,Ukraine,0.319,0.359,0.322,Away Win,Draw/ET
+Scotland,Italy,0.357,0.333,0.31,Home Win,Draw/ET
+Scotland,Italy,0.335,0.36,0.304,Away Win,Draw/ET
+Scotland,France,0.331,0.36,0.309,Away Win,Draw/ET
+Scotland,Georgia,0.292,0.41,0.298,Away Win,Draw/ET
+Scotland,Norway,0.315,0.355,0.33,Away Win,Draw/ET
+Scotland,Iceland,0.297,0.386,0.316,Away Win,Draw/ET
+Scotland,Netherlands,0.301,0.394,0.305,Away Win,Draw/ET
+Scotland,Netherlands,0.259,0.422,0.318,Away Win,Draw/ET
+Scotland,Norway,0.246,0.43,0.324,Away Win,Draw/ET
+Scotland,Spain,0.259,0.417,0.324,Away Win,Draw/ET
+Scotland,Lithuania,0.236,0.439,0.325,Away Win,Draw/ET
+Scotland,Liechtenstein,0.24,0.446,0.314,Away Win,Draw/ET
+Scotland,Spain,0.279,0.38,0.341,Away Win,Draw/ET
+Scotland,Serbia,0.211,0.452,0.338,Away Win,Draw/ET
+Scotland,Wales,0.238,0.421,0.341,Away Win,Draw/ET
+Scotland,Belgium,0.279,0.382,0.339,Away Win,Draw/ET
+Scotland,Wales,0.293,0.371,0.336,Away Win,Draw/ET
+Scotland,Belgium,0.341,0.316,0.342,Draw/ET,Draw/ET
+Scotland,Croatia,0.306,0.356,0.338,Away Win,Draw/ET
+Scotland,Serbia,0.251,0.43,0.319,Away Win,Draw/ET
+Scotland,Croatia,0.284,0.405,0.311,Away Win,Draw/ET
+Scotland,Germany,0.272,0.435,0.293,Away Win,Draw/ET
+Scotland,Germany,0.229,0.493,0.277,Away Win,Draw/ET
+Scotland,Poland,0.2,0.531,0.27,Away Win,Away Win
+Scotland,Brazil,0.263,0.391,0.346,Away Win,Draw/ET
+Scotland,Morocco,0.254,0.404,0.342,Away Win,Draw/ET
+Scotland,Haiti,0.216,0.443,0.341,Away Win,Draw/ET
+Senegal,Turkey,0.333,0.419,0.249,Away Win,Draw/ET
+Senegal,France,0.281,0.391,0.327,Away Win,Draw/ET
+Senegal,Denmark,0.237,0.452,0.312,Away Win,Draw/ET
+Senegal,Sweden,0.241,0.403,0.356,Away Win,Draw/ET
+Senegal,Iraq,0.238,0.382,0.381,Away Win,Draw/ET
+Senegal,Norway,0.266,0.325,0.409,Draw/ET,Draw/ET
+Senegal,France,0.25,0.354,0.396,Draw/ET,Draw/ET
+Serbia,Finland,0.25,0.446,0.305,Away Win,Draw/ET
+Serbia,Poland,0.288,0.322,0.39,Draw/ET,Draw/ET
+Serbia,Kazakhstan,0.292,0.299,0.409,Draw/ET,Draw/ET
+Serbia,Kazakhstan,0.358,0.245,0.396,Draw/ET,Draw/ET
+Serbia,Finland,0.388,0.206,0.406,Draw/ET,Home Win
+Serbia,Belgium,0.39,0.213,0.397,Draw/ET,Home Win
+Serbia,Portugal,0.386,0.218,0.395,Draw/ET,Home Win
+Serbia,Armenia,0.384,0.21,0.406,Draw/ET,Home Win
+Serbia,Azerbaijan,0.414,0.204,0.382,Home Win,Home Win
+Serbia,France,0.469,0.187,0.344,Home Win,Home Win
+Serbia,Estonia,0.41,0.263,0.327,Home Win,Home Win
+Serbia,Ghana,0.393,0.285,0.322,Home Win,Draw/ET
+Serbia,Italy,0.378,0.296,0.327,Home Win,Draw/ET
+Serbia,Germany,0.358,0.313,0.329,Home Win,Draw/ET
+Serbia,Australia,0.34,0.338,0.322,Home Win,Draw/ET
+Serbia,Italy,0.301,0.366,0.333,Away Win,Draw/ET
+Serbia,Estonia,0.25,0.405,0.345,Away Win,Draw/ET
+Serbia,Slovenia,0.293,0.326,0.38,Draw/ET,Draw/ET
+Serbia,Wales,0.281,0.345,0.374,Draw/ET,Draw/ET
+Serbia,Belgium,0.302,0.32,0.379,Draw/ET,Draw/ET
+Serbia,Scotland,0.306,0.308,0.386,Draw/ET,Draw/ET
+Serbia,Scotland,0.332,0.28,0.388,Draw/ET,Draw/ET
+Serbia,Croatia,0.346,0.257,0.397,Draw/ET,Draw/ET
+Serbia,Croatia,0.335,0.25,0.415,Draw/ET,Draw/ET
+Serbia,Belgium,0.295,0.275,0.43,Draw/ET,Draw/ET
+Serbia,Wales,0.281,0.282,0.437,Draw/ET,Draw/ET
+Serbia,Portugal,0.284,0.289,0.427,Draw/ET,Draw/ET
+Serbia,Portugal,0.267,0.298,0.434,Draw/ET,Draw/ET
+Serbia,Albania,0.249,0.321,0.43,Draw/ET,Draw/ET
+Slovakia,Cyprus,0.173,0.449,0.378,Away Win,Away Win
+Slovakia,Germany,0.347,0.351,0.301,Away Win,Draw/ET
+Slovakia,Wales,0.29,0.404,0.306,Away Win,Draw/ET
+Slovakia,Wales,0.329,0.378,0.293,Away Win,Draw/ET
+Slovakia,Cyprus,0.32,0.344,0.336,Away Win,Draw/ET
+Slovakia,Germany,0.333,0.324,0.342,Draw/ET,Draw/ET
+Slovakia,Paraguay,0.301,0.356,0.343,Away Win,Draw/ET
+Slovakia,Italy,0.311,0.354,0.335,Away Win,Draw/ET
+Slovakia,Russia,0.268,0.387,0.345,Away Win,Draw/ET
+Slovakia,Armenia,0.275,0.384,0.342,Away Win,Draw/ET
+Slovakia,New Zealand,0.275,0.377,0.348,Away Win,Draw/ET
+Slovakia,Netherlands,0.286,0.386,0.328,Away Win,Draw/ET
+Slovakia,Andorra,0.236,0.448,0.316,Away Win,Draw/ET
+Slovakia,Armenia,0.318,0.352,0.33,Away Win,Draw/ET
+Slovakia,Russia,0.344,0.325,0.331,Home Win,Draw/ET
+Slovakia,Andorra,0.338,0.329,0.333,Home Win,Draw/ET
+Slovakia,Liechtenstein,0.413,0.258,0.329,Home Win,Home Win
+Slovakia,Latvia,0.427,0.232,0.341,Home Win,Home Win
+Slovakia,Greece,0.428,0.221,0.352,Home Win,Home Win
+Slovakia,Lithuania,0.443,0.19,0.367,Home Win,Home Win
+Slovakia,Lithuania,0.399,0.23,0.372,Home Win,Home Win
+Slovakia,Bosnia and Herzegovina,0.393,0.222,0.386,Home Win,Home Win
+Slovakia,Liechtenstein,0.392,0.217,0.39,Home Win,Home Win
+Slovakia,Bosnia and Herzegovina,0.366,0.231,0.403,Draw/ET,Home Win
+Slovakia,Greece,0.322,0.275,0.403,Draw/ET,Draw/ET
+Slovakia,Latvia,0.297,0.323,0.38,Draw/ET,Draw/ET
+Slovakia,Luxembourg,0.33,0.319,0.351,Draw/ET,Draw/ET
+Slovakia,Spain,0.369,0.289,0.343,Home Win,Draw/ET
+Slovakia,Luxembourg,0.333,0.338,0.329,Away Win,Draw/ET
+Slovenia,Paraguay,0.647,0.147,0.206,Home Win,Home Win
+Slovenia,France,0.45,0.247,0.303,Home Win,Home Win
+Slovenia,Spain,0.28,0.351,0.369,Draw/ET,Draw/ET
+Slovenia,South Africa,0.238,0.401,0.361,Away Win,Draw/ET
+Slovenia,France,0.251,0.403,0.346,Away Win,Draw/ET
+Slovenia,Croatia,0.223,0.42,0.357,Away Win,Draw/ET
+Slovenia,Croatia,0.223,0.414,0.362,Away Win,Draw/ET
+Slovenia,Luxembourg,0.182,0.448,0.37,Away Win,Away Win
+Slovenia,Bulgaria,0.235,0.402,0.363,Away Win,Draw/ET
+Slovenia,Belarus,0.265,0.377,0.358,Away Win,Draw/ET
+Slovenia,Netherlands,0.295,0.356,0.349,Away Win,Draw/ET
+Slovenia,Romania,0.26,0.386,0.354,Away Win,Draw/ET
+Slovenia,Belarus,0.262,0.403,0.335,Away Win,Draw/ET
+Slovenia,Albania,0.282,0.395,0.323,Away Win,Draw/ET
+Slovenia,Bulgaria,0.292,0.373,0.335,Away Win,Draw/ET
+Slovenia,Albania,0.22,0.443,0.337,Away Win,Draw/ET
+Slovenia,Romania,0.238,0.449,0.313,Away Win,Draw/ET
+Slovenia,Luxembourg,0.208,0.481,0.312,Away Win,Away Win
+Slovenia,Netherlands,0.294,0.407,0.3,Away Win,Draw/ET
+Slovenia,United States,0.29,0.405,0.305,Away Win,Draw/ET
+Slovenia,England,0.278,0.42,0.302,Away Win,Draw/ET
+Slovenia,Estonia,0.255,0.454,0.29,Away Win,Draw/ET
+Slovenia,Algeria,0.292,0.413,0.295,Away Win,Draw/ET
+Slovenia,Italy,0.312,0.382,0.307,Away Win,Draw/ET
+Slovenia,Estonia,0.332,0.355,0.313,Away Win,Draw/ET
+Slovenia,Serbia,0.286,0.36,0.353,Away Win,Draw/ET
+Slovenia,Italy,0.323,0.325,0.352,Draw/ET,Draw/ET
+Slovenia,Switzerland,0.314,0.325,0.361,Draw/ET,Draw/ET
+Slovenia,Cyprus,0.321,0.31,0.369,Draw/ET,Draw/ET
+Slovenia,Norway,0.318,0.292,0.39,Draw/ET,Draw/ET
+Slovenia,Albania,0.282,0.325,0.392,Draw/ET,Draw/ET
+Slovenia,Iceland,0.31,0.291,0.399,Draw/ET,Draw/ET
+Slovenia,Albania,0.303,0.297,0.4,Draw/ET,Draw/ET
+Slovenia,Norway,0.321,0.296,0.383,Draw/ET,Draw/ET
+Slovenia,Iceland,0.339,0.284,0.377,Draw/ET,Draw/ET
+Slovenia,Cyprus,0.376,0.272,0.351,Home Win,Draw/ET
+Slovenia,Switzerland,0.384,0.276,0.341,Home Win,Draw/ET
+South Africa,Spain,0.308,0.245,0.447,Draw/ET,Draw/ET
+South Africa,Paraguay,0.224,0.398,0.378,Away Win,Draw/ET
+South Africa,Mexico,0.24,0.398,0.362,Away Win,Draw/ET
+South Africa,Uruguay,0.228,0.416,0.356,Away Win,Draw/ET
+South Africa,France,0.211,0.442,0.348,Away Win,Away Win
+South Africa,South Korea,0.196,0.434,0.37,Away Win,Away Win
+South Africa,Mexico,0.189,0.43,0.381,Away Win,Away Win
+South Africa,Czechia,0.181,0.446,0.374,Away Win,Away Win
+South Korea,Portugal,0.339,0.243,0.418,Draw/ET,Draw/ET
+South Korea,United States,0.253,0.332,0.415,Draw/ET,Draw/ET
+South Korea,Italy,0.25,0.308,0.442,Draw/ET,Draw/ET
+South Korea,Spain,0.238,0.345,0.417,Draw/ET,Draw/ET
+South Korea,Germany,0.233,0.381,0.386,Draw/ET,Draw/ET
+South Korea,Turkey,0.237,0.392,0.371,Away Win,Draw/ET
+South Korea,Togo,0.234,0.373,0.394,Draw/ET,Draw/ET
+South Korea,France,0.246,0.359,0.394,Draw/ET,Draw/ET
+South Korea,Switzerland,0.247,0.378,0.374,Away Win,Draw/ET
+South Korea,Greece,0.242,0.389,0.369,Away Win,Draw/ET
+South Korea,Argentina,0.259,0.36,0.382,Draw/ET,Draw/ET
+South Korea,Uruguay,0.249,0.372,0.379,Draw/ET,Draw/ET
+South Korea,Algeria,0.242,0.371,0.387,Draw/ET,Draw/ET
+South Korea,Belgium,0.25,0.395,0.355,Away Win,Draw/ET
+South Korea,Czechia,0.215,0.467,0.318,Away Win,Draw/ET
+South Korea,South Africa,0.244,0.418,0.338,Away Win,Draw/ET
+South Korea,Mexico,0.273,0.392,0.335,Away Win,Draw/ET
+Spain,Paraguay,0.559,0.157,0.284,Home Win,Home Win
+Spain,Greece,0.534,0.173,0.293,Home Win,Home Win
+Spain,South Africa,0.543,0.177,0.28,Home Win,Home Win
+Spain,South Korea,0.542,0.172,0.285,Home Win,Home Win
+Spain,Greece,0.514,0.171,0.315,Home Win,Home Win
+Spain,Norway,0.498,0.181,0.321,Home Win,Home Win
+Spain,Norway,0.501,0.185,0.315,Home Win,Home Win
+Spain,Russia,0.499,0.192,0.309,Home Win,Home Win
+Spain,Portugal,0.487,0.192,0.321,Home Win,Home Win
+Spain,Greece,0.458,0.215,0.326,Home Win,Home Win
+Spain,Ukraine,0.429,0.23,0.341,Home Win,Home Win
+Spain,Tunisia,0.437,0.23,0.333,Home Win,Home Win
+Spain,France,0.441,0.211,0.347,Home Win,Home Win
+Spain,Sweden,0.409,0.229,0.362,Home Win,Home Win
+Spain,Saudi Arabia,0.38,0.238,0.383,Draw/ET,Home Win
+Spain,Denmark,0.396,0.213,0.391,Home Win,Home Win
+Spain,Iceland,0.396,0.199,0.405,Draw/ET,Home Win
+Spain,Latvia,0.43,0.155,0.414,Home Win,Home Win
+Spain,Sweden,0.447,0.138,0.415,Home Win,Home Win
+Spain,Latvia,0.442,0.147,0.41,Home Win,Home Win
+Spain,Liechtenstein,0.475,0.109,0.417,Home Win,Home Win
+Spain,Iceland,0.537,0.084,0.379,Home Win,Home Win
+Spain,Denmark,0.56,0.086,0.354,Home Win,Home Win
+Spain,Russia,0.573,0.087,0.34,Home Win,Home Win
+Spain,Italy,0.555,0.108,0.337,Home Win,Home Win
+Spain,Bosnia and Herzegovina,0.504,0.132,0.364,Home Win,Home Win
+Spain,Armenia,0.522,0.117,0.361,Home Win,Home Win
+Spain,Sweden,0.548,0.127,0.325,Home Win,Home Win
+Spain,Greece,0.501,0.151,0.348,Home Win,Home Win
+Spain,Germany,0.471,0.168,0.361,Home Win,Home Win
+Spain,Estonia,0.448,0.163,0.389,Home Win,Home Win
+Spain,Belgium,0.49,0.143,0.367,Home Win,Home Win
+Spain,Turkey,0.539,0.133,0.328,Home Win,Home Win
+Spain,Belgium,0.54,0.147,0.313,Home Win,Home Win
+Spain,Turkey,0.542,0.154,0.304,Home Win,Home Win
+Spain,Bosnia and Herzegovina,0.551,0.155,0.294,Home Win,Home Win
+Spain,Lithuania,0.589,0.149,0.262,Home Win,Home Win
+Spain,Switzerland,0.642,0.123,0.235,Home Win,Home Win
+Spain,Honduras,0.611,0.132,0.257,Home Win,Home Win
+Spain,Portugal,0.617,0.121,0.262,Home Win,Home Win
+Spain,Scotland,0.608,0.116,0.275,Home Win,Home Win
+Spain,Paraguay,0.591,0.111,0.298,Home Win,Home Win
+Spain,Netherlands,0.591,0.107,0.302,Home Win,Home Win
+Spain,Germany,0.533,0.117,0.35,Home Win,Home Win
+Spain,Liechtenstein,0.485,0.139,0.376,Home Win,Home Win
+Spain,Scotland,0.566,0.119,0.315,Home Win,Home Win
+Spain,Lithuania,0.569,0.122,0.308,Home Win,Home Win
+Spain,Italy,0.61,0.114,0.276,Home Win,Home Win
+Spain,France,0.586,0.129,0.284,Home Win,Home Win
+Spain,Italy,0.582,0.133,0.285,Home Win,Home Win
+Spain,France,0.614,0.124,0.263,Home Win,Home Win
+Spain,Croatia,0.634,0.117,0.249,Home Win,Home Win
+Spain,Portugal,0.552,0.147,0.301,Home Win,Home Win
+Spain,Georgia,0.527,0.159,0.314,Home Win,Home Win
+Spain,Belarus,0.522,0.153,0.325,Home Win,Home Win
+Spain,Finland,0.564,0.139,0.298,Home Win,Home Win
+Spain,Belarus,0.56,0.128,0.311,Home Win,Home Win
+Spain,Georgia,0.575,0.116,0.309,Home Win,Home Win
+Spain,France,0.599,0.097,0.304,Home Win,Home Win
+Spain,Finland,0.61,0.102,0.288,Home Win,Home Win
+Spain,Netherlands,0.633,0.095,0.272,Home Win,Home Win
+Spain,Chile,0.566,0.133,0.301,Home Win,Home Win
+Spain,Australia,0.491,0.155,0.354,Home Win,Home Win
+Spain,Slovakia,0.5,0.161,0.338,Home Win,Home Win
+Spain,Luxembourg,0.475,0.171,0.353,Home Win,Home Win
+Spain,Saudi Arabia,0.486,0.169,0.344,Home Win,Home Win
+Spain,Uruguay,0.504,0.161,0.335,Home Win,Home Win
+Sweden,Argentina,0.529,0.183,0.288,Home Win,Home Win
+Sweden,Senegal,0.395,0.295,0.309,Home Win,Draw/ET
+Sweden,England,0.404,0.281,0.315,Home Win,Draw/ET
+Sweden,Latvia,0.371,0.291,0.338,Home Win,Draw/ET
+Sweden,Bulgaria,0.391,0.271,0.338,Home Win,Draw/ET
+Sweden,Netherlands,0.41,0.259,0.332,Home Win,Home Win
+Sweden,Italy,0.39,0.285,0.326,Home Win,Draw/ET
+Sweden,Denmark,0.356,0.325,0.319,Home Win,Draw/ET
+Sweden,Spain,0.364,0.311,0.325,Home Win,Draw/ET
+Sweden,Paraguay,0.345,0.33,0.326,Home Win,Draw/ET
+Sweden,England,0.364,0.307,0.33,Home Win,Draw/ET
+Sweden,Iceland,0.335,0.342,0.323,Away Win,Draw/ET
+Sweden,Germany,0.345,0.33,0.325,Home Win,Draw/ET
+Sweden,Iceland,0.354,0.342,0.304,Home Win,Draw/ET
+Sweden,Denmark,0.408,0.284,0.308,Home Win,Draw/ET
+Sweden,Latvia,0.4,0.274,0.327,Home Win,Draw/ET
+Sweden,Denmark,0.436,0.235,0.328,Home Win,Home Win
+Sweden,Liechtenstein,0.423,0.27,0.307,Home Win,Home Win
+Sweden,Spain,0.494,0.199,0.307,Home Win,Home Win
+Sweden,Spain,0.442,0.247,0.311,Home Win,Home Win
+Sweden,Greece,0.411,0.248,0.341,Home Win,Home Win
+Sweden,Russia,0.362,0.285,0.353,Home Win,Draw/ET
+Sweden,Netherlands,0.355,0.306,0.34,Home Win,Draw/ET
+Sweden,Finland,0.292,0.364,0.344,Away Win,Draw/ET
+Sweden,Netherlands,0.325,0.338,0.338,Away Win,Draw/ET
+Sweden,Hungary,0.243,0.453,0.304,Away Win,Draw/ET
+Sweden,Finland,0.267,0.404,0.328,Away Win,Draw/ET
+Sweden,England,0.313,0.361,0.326,Away Win,Draw/ET
+Sweden,France,0.306,0.365,0.328,Away Win,Draw/ET
+Sweden,Kazakhstan,0.332,0.365,0.304,Away Win,Draw/ET
+Sweden,Ukraine,0.421,0.287,0.292,Home Win,Home Win
+Sweden,Germany,0.394,0.29,0.316,Home Win,Draw/ET
+Sweden,Austria,0.405,0.28,0.315,Home Win,Home Win
+Sweden,Germany,0.418,0.271,0.311,Home Win,Home Win
+Sweden,Portugal,0.377,0.305,0.317,Home Win,Draw/ET
+Sweden,Austria,0.384,0.307,0.309,Home Win,Draw/ET
+Sweden,Kazakhstan,0.397,0.288,0.315,Home Win,Draw/ET
+Sweden,Portugal,0.392,0.285,0.323,Home Win,Draw/ET
+Sweden,Austria,0.383,0.302,0.315,Home Win,Draw/ET
+Sweden,Tunisia,0.379,0.312,0.309,Home Win,Draw/ET
+Sweden,Japan,0.39,0.296,0.314,Home Win,Draw/ET
+Sweden,Netherlands,0.355,0.333,0.312,Home Win,Draw/ET
+Switzerland,Albania,0.415,0.311,0.274,Home Win,Draw/ET
+Switzerland,Russia,0.439,0.266,0.296,Home Win,Home Win
+Switzerland,Albania,0.385,0.299,0.316,Home Win,Draw/ET
+Switzerland,Russia,0.409,0.283,0.307,Home Win,Home Win
+Switzerland,Croatia,0.374,0.3,0.326,Home Win,Draw/ET
+Switzerland,France,0.355,0.319,0.326,Home Win,Draw/ET
+Switzerland,England,0.314,0.366,0.32,Away Win,Draw/ET
+Switzerland,South Korea,0.276,0.384,0.34,Away Win,Draw/ET
+Switzerland,Ukraine,0.273,0.4,0.328,Away Win,Draw/ET
+Switzerland,France,0.279,0.387,0.334,Away Win,Draw/ET
+Switzerland,Togo,0.246,0.419,0.336,Away Win,Draw/ET
+Switzerland,Turkey,0.286,0.375,0.339,Away Win,Draw/ET
+Switzerland,Portugal,0.287,0.355,0.358,Draw/ET,Draw/ET
+Switzerland,England,0.317,0.31,0.373,Draw/ET,Draw/ET
+Switzerland,Wales,0.324,0.314,0.362,Draw/ET,Draw/ET
+Switzerland,Honduras,0.332,0.301,0.367,Draw/ET,Draw/ET
+Switzerland,Montenegro,0.33,0.293,0.377,Draw/ET,Draw/ET
+Switzerland,Spain,0.342,0.259,0.399,Draw/ET,Draw/ET
+Switzerland,Bulgaria,0.284,0.335,0.381,Draw/ET,Draw/ET
+Switzerland,Montenegro,0.295,0.339,0.365,Draw/ET,Draw/ET
+Switzerland,Bulgaria,0.299,0.318,0.383,Draw/ET,Draw/ET
+Switzerland,England,0.324,0.3,0.376,Draw/ET,Draw/ET
+Switzerland,Wales,0.285,0.32,0.395,Draw/ET,Draw/ET
+Switzerland,Albania,0.301,0.324,0.375,Draw/ET,Draw/ET
+Switzerland,Norway,0.332,0.327,0.341,Draw/ET,Draw/ET
+Switzerland,Slovenia,0.358,0.273,0.37,Draw/ET,Draw/ET
+Switzerland,Iceland,0.371,0.272,0.357,Home Win,Draw/ET
+Switzerland,Cyprus,0.405,0.274,0.322,Home Win,Home Win
+Switzerland,Iceland,0.434,0.225,0.341,Home Win,Home Win
+Switzerland,Slovenia,0.48,0.196,0.324,Home Win,Home Win
+Switzerland,Cyprus,0.485,0.194,0.321,Home Win,Home Win
+Switzerland,Norway,0.487,0.179,0.334,Home Win,Home Win
+Switzerland,Albania,0.509,0.172,0.319,Home Win,Home Win
+Switzerland,England,0.528,0.162,0.31,Home Win,Home Win
+Switzerland,Ecuador,0.473,0.184,0.343,Home Win,Home Win
+Switzerland,France,0.432,0.22,0.348,Home Win,Home Win
+Switzerland,Argentina,0.388,0.267,0.345,Home Win,Home Win
+Switzerland,Canada,0.323,0.362,0.315,Away Win,Draw/ET
+Switzerland,Bosnia and Herzegovina,0.363,0.338,0.298,Home Win,Draw/ET
+Switzerland,Qatar,0.416,0.278,0.306,Home Win,Home Win
+Togo,France,0.125,0.595,0.28,Away Win,Away Win
+Togo,South Korea,0.093,0.68,0.227,Away Win,Away Win
+Tunisia,Russia,0.186,0.443,0.37,Away Win,Away Win
+Tunisia,Japan,0.183,0.494,0.323,Away Win,Away Win
+Tunisia,Saudi Arabia,0.179,0.508,0.313,Away Win,Away Win
+Tunisia,Spain,0.225,0.494,0.282,Away Win,Draw/ET
+Tunisia,Ukraine,0.212,0.527,0.261,Away Win,Away Win
+Tunisia,Netherlands,0.202,0.447,0.35,Away Win,Away Win
+Tunisia,Japan,0.168,0.508,0.324,Away Win,Away Win
+Tunisia,Sweden,0.163,0.505,0.332,Away Win,Away Win
+Turkey,Brazil,0.88,0.041,0.079,Home Win,Home Win
+Turkey,Japan,0.594,0.216,0.189,Home Win,Home Win
+Turkey,Senegal,0.518,0.242,0.24,Home Win,Home Win
+Turkey,Brazil,0.49,0.253,0.257,Home Win,Home Win
+Turkey,South Korea,0.423,0.306,0.271,Home Win,Home Win
+Turkey,England,0.425,0.32,0.254,Home Win,Home Win
+Turkey,Latvia,0.399,0.329,0.272,Home Win,Draw/ET
+Turkey,England,0.336,0.369,0.295,Away Win,Draw/ET
+Turkey,Latvia,0.34,0.344,0.317,Away Win,Draw/ET
+Turkey,Malta,0.36,0.326,0.314,Home Win,Draw/ET
+Turkey,Norway,0.411,0.288,0.301,Home Win,Home Win
+Turkey,Hungary,0.427,0.255,0.318,Home Win,Home Win
+Turkey,Greece,0.425,0.231,0.345,Home Win,Home Win
+Turkey,Bosnia and Herzegovina,0.429,0.234,0.337,Home Win,Home Win
+Turkey,Greece,0.417,0.232,0.351,Home Win,Home Win
+Turkey,Bosnia and Herzegovina,0.434,0.228,0.338,Home Win,Home Win
+Turkey,Malta,0.424,0.236,0.341,Home Win,Home Win
+Turkey,Norway,0.415,0.239,0.346,Home Win,Home Win
+Turkey,Portugal,0.424,0.251,0.325,Home Win,Home Win
+Turkey,Switzerland,0.4,0.28,0.32,Home Win,Home Win
+Turkey,Croatia,0.414,0.278,0.308,Home Win,Home Win
+Turkey,Germany,0.389,0.312,0.299,Home Win,Draw/ET
+Turkey,Spain,0.369,0.301,0.329,Home Win,Draw/ET
+Turkey,Spain,0.32,0.343,0.337,Away Win,Draw/ET
+Turkey,Belgium,0.244,0.408,0.348,Away Win,Draw/ET
+Turkey,Germany,0.259,0.384,0.357,Away Win,Draw/ET
+Turkey,Austria,0.242,0.397,0.361,Away Win,Draw/ET
+Turkey,Kazakhstan,0.251,0.371,0.378,Draw/ET,Draw/ET
+Turkey,Germany,0.291,0.303,0.406,Draw/ET,Draw/ET
+Turkey,Azerbaijan,0.28,0.343,0.377,Draw/ET,Draw/ET
+Turkey,Croatia,0.333,0.266,0.401,Draw/ET,Draw/ET
+Turkey,Belgium,0.347,0.264,0.389,Draw/ET,Draw/ET
+Turkey,Austria,0.343,0.277,0.38,Draw/ET,Draw/ET
+Turkey,Croatia,0.383,0.246,0.371,Home Win,Home Win
+Turkey,Estonia,0.354,0.283,0.362,Draw/ET,Draw/ET
+Turkey,Romania,0.328,0.311,0.361,Draw/ET,Draw/ET
+Turkey,Netherlands,0.359,0.283,0.358,Home Win,Draw/ET
+Turkey,Hungary,0.293,0.359,0.349,Away Win,Draw/ET
+Turkey,Hungary,0.313,0.326,0.361,Draw/ET,Draw/ET
+Turkey,Andorra,0.295,0.319,0.386,Draw/ET,Draw/ET
+Turkey,Netherlands,0.346,0.256,0.398,Draw/ET,Draw/ET
+Turkey,Andorra,0.321,0.255,0.424,Draw/ET,Draw/ET
+Turkey,Romania,0.374,0.228,0.398,Draw/ET,Home Win
+Turkey,Estonia,0.383,0.229,0.388,Draw/ET,Home Win
+Turkey,Latvia,0.45,0.196,0.354,Home Win,Home Win
+Turkey,Netherlands,0.464,0.173,0.363,Home Win,Home Win
+Turkey,Iceland,0.462,0.188,0.35,Home Win,Home Win
+Turkey,Netherlands,0.394,0.237,0.37,Home Win,Home Win
+Turkey,Kazakhstan,0.417,0.234,0.349,Home Win,Home Win
+Ukraine,Armenia,0.357,0.323,0.321,Home Win,Draw/ET
+Ukraine,Georgia,0.428,0.264,0.308,Home Win,Home Win
+Ukraine,Scotland,0.463,0.244,0.293,Home Win,Home Win
+Ukraine,Tunisia,0.444,0.216,0.34,Home Win,Home Win
+Ukraine,Italy,0.438,0.224,0.337,Home Win,Home Win
+Ukraine,Spain,0.393,0.252,0.355,Home Win,Draw/ET
+Ukraine,Saudi Arabia,0.361,0.292,0.347,Home Win,Draw/ET
+Ukraine,Italy,0.378,0.252,0.37,Home Win,Draw/ET
+Ukraine,Switzerland,0.329,0.285,0.386,Draw/ET,Draw/ET
+Ukraine,Lithuania,0.298,0.303,0.4,Draw/ET,Draw/ET
+Ukraine,Italy,0.306,0.3,0.395,Draw/ET,Draw/ET
+Ukraine,France,0.268,0.316,0.416,Draw/ET,Draw/ET
+Ukraine,France,0.265,0.325,0.41,Draw/ET,Draw/ET
+Ukraine,Georgia,0.261,0.333,0.405,Draw/ET,Draw/ET
+Ukraine,Scotland,0.256,0.366,0.379,Draw/ET,Draw/ET
+Ukraine,Lithuania,0.269,0.348,0.383,Draw/ET,Draw/ET
+Ukraine,Sweden,0.292,0.342,0.366,Draw/ET,Draw/ET
+Ukraine,France,0.264,0.393,0.343,Away Win,Draw/ET
+Ukraine,England,0.276,0.41,0.315,Away Win,Draw/ET
+Ukraine,Montenegro,0.282,0.397,0.321,Away Win,Draw/ET
+Ukraine,England,0.316,0.339,0.345,Draw/ET,Draw/ET
+Ukraine,England,0.285,0.378,0.337,Away Win,Draw/ET
+Ukraine,Poland,0.279,0.388,0.333,Away Win,Draw/ET
+Ukraine,France,0.276,0.384,0.339,Away Win,Draw/ET
+Ukraine,Poland,0.284,0.384,0.332,Away Win,Draw/ET
+Ukraine,France,0.317,0.35,0.333,Away Win,Draw/ET
+United States,Poland,0.242,0.372,0.386,Draw/ET,Away Win
+United States,South Korea,0.274,0.324,0.402,Draw/ET,Draw/ET
+United States,Germany,0.309,0.347,0.344,Away Win,Draw/ET
+United States,Mexico,0.297,0.329,0.374,Draw/ET,Draw/ET
+United States,Italy,0.308,0.333,0.359,Draw/ET,Draw/ET
+United States,Ghana,0.29,0.351,0.359,Draw/ET,Draw/ET
+United States,Ghana,0.309,0.331,0.36,Draw/ET,Draw/ET
+United States,Algeria,0.319,0.321,0.36,Draw/ET,Draw/ET
+United States,England,0.351,0.294,0.355,Draw/ET,Draw/ET
+United States,Slovenia,0.328,0.303,0.369,Draw/ET,Draw/ET
+United States,Guatemala,0.341,0.3,0.36,Draw/ET,Draw/ET
+United States,Panama,0.362,0.278,0.36,Home Win,Draw/ET
+United States,Mexico,0.394,0.25,0.357,Home Win,Home Win
+United States,Jamaica,0.392,0.259,0.349,Home Win,Draw/ET
+United States,Honduras,0.426,0.24,0.334,Home Win,Home Win
+United States,Mexico,0.41,0.262,0.328,Home Win,Home Win
+United States,Jamaica,0.442,0.249,0.31,Home Win,Home Win
+United States,Panama,0.477,0.238,0.286,Home Win,Home Win
+United States,Portugal,0.458,0.25,0.292,Home Win,Home Win
+United States,Germany,0.436,0.274,0.29,Home Win,Home Win
+United States,Ghana,0.386,0.319,0.294,Home Win,Draw/ET
+United States,Belgium,0.376,0.343,0.281,Home Win,Draw/ET
+Uruguay,France,0.264,0.367,0.368,Draw/ET,Draw/ET
+Uruguay,Senegal,0.203,0.419,0.378,Away Win,Away Win
+Uruguay,Bolivia,0.233,0.372,0.395,Draw/ET,Draw/ET
+Uruguay,Chile,0.302,0.339,0.36,Draw/ET,Draw/ET
+Uruguay,Paraguay,0.306,0.329,0.365,Draw/ET,Draw/ET
+Uruguay,Brazil,0.308,0.327,0.366,Draw/ET,Draw/ET
+Uruguay,Venezuela,0.281,0.329,0.39,Draw/ET,Draw/ET
+Uruguay,Peru,0.299,0.31,0.391,Draw/ET,Draw/ET
+Uruguay,Ecuador,0.355,0.261,0.383,Draw/ET,Draw/ET
+Uruguay,Colombia,0.366,0.255,0.379,Draw/ET,Draw/ET
+Uruguay,Argentina,0.346,0.268,0.386,Draw/ET,Draw/ET
+Uruguay,Paraguay,0.334,0.29,0.376,Draw/ET,Draw/ET
+Uruguay,Brazil,0.344,0.287,0.369,Draw/ET,Draw/ET
+Uruguay,Colombia,0.336,0.301,0.363,Draw/ET,Draw/ET
+Uruguay,Argentina,0.331,0.312,0.357,Draw/ET,Draw/ET
+Uruguay,Ecuador,0.29,0.347,0.362,Draw/ET,Draw/ET
+Uruguay,France,0.293,0.354,0.352,Away Win,Draw/ET
+Uruguay,South Korea,0.296,0.353,0.351,Away Win,Draw/ET
+Uruguay,Ghana,0.326,0.319,0.355,Draw/ET,Draw/ET
+Uruguay,Netherlands,0.333,0.324,0.343,Draw/ET,Draw/ET
+Uruguay,Germany,0.35,0.323,0.327,Home Win,Draw/ET
+Uruguay,South Africa,0.324,0.343,0.332,Away Win,Draw/ET
+Uruguay,Mexico,0.367,0.311,0.322,Home Win,Draw/ET
+Uruguay,Bolivia,0.36,0.308,0.332,Home Win,Draw/ET
+Uruguay,Chile,0.386,0.276,0.338,Home Win,Draw/ET
+Uruguay,Paraguay,0.378,0.271,0.351,Home Win,Draw/ET
+Uruguay,Venezuela,0.378,0.259,0.363,Home Win,Draw/ET
+Uruguay,Peru,0.43,0.224,0.346,Home Win,Home Win
+Uruguay,Ecuador,0.476,0.195,0.328,Home Win,Home Win
+Uruguay,Colombia,0.463,0.201,0.336,Home Win,Home Win
+Uruguay,Argentina,0.475,0.21,0.315,Home Win,Home Win
+Uruguay,Bolivia,0.436,0.247,0.317,Home Win,Home Win
+Uruguay,Paraguay,0.465,0.237,0.298,Home Win,Home Win
+Uruguay,Colombia,0.462,0.234,0.304,Home Win,Home Win
+Uruguay,Argentina,0.437,0.25,0.313,Home Win,Home Win
+Uruguay,Chile,0.396,0.28,0.324,Home Win,Home Win
+Uruguay,Venezuela,0.377,0.301,0.323,Home Win,Home Win
+Uruguay,Peru,0.386,0.292,0.322,Home Win,Home Win
+Uruguay,Ecuador,0.404,0.27,0.327,Home Win,Home Win
+Uruguay,England,0.373,0.294,0.333,Home Win,Draw/ET
+Uruguay,Colombia,0.355,0.321,0.324,Home Win,Draw/ET
+Uruguay,Colombia,0.329,0.331,0.339,Draw/ET,Draw/ET
+Uruguay,Chile,0.344,0.323,0.333,Home Win,Draw/ET
+Uruguay,Bolivia,0.346,0.331,0.323,Home Win,Draw/ET
+Uruguay,Ecuador,0.364,0.317,0.319,Home Win,Draw/ET
+Uruguay,Spain,0.372,0.303,0.325,Home Win,Draw/ET
+Uruguay,Saudi Arabia,0.325,0.343,0.332,Away Win,Draw/ET
+Uzbekistan,Portugal,0.119,0.58,0.301,Away Win,Away Win
+Venezuela,Ecuador,0.113,0.442,0.445,Draw/ET,Away Win
+Venezuela,Colombia,0.203,0.413,0.384,Away Win,Away Win
+Venezuela,Chile,0.214,0.431,0.354,Away Win,Away Win
+Venezuela,Brazil,0.218,0.429,0.353,Away Win,Away Win
+Venezuela,Uruguay,0.185,0.458,0.357,Away Win,Away Win
+Venezuela,Peru,0.192,0.454,0.353,Away Win,Away Win
+Venezuela,Paraguay,0.209,0.446,0.345,Away Win,Away Win
+Venezuela,Argentina,0.225,0.45,0.324,Away Win,Draw/ET
+Venezuela,Bolivia,0.202,0.464,0.334,Away Win,Away Win
+Venezuela,Ecuador,0.221,0.43,0.349,Away Win,Draw/ET
+Venezuela,Colombia,0.23,0.43,0.341,Away Win,Draw/ET
+Venezuela,Chile,0.264,0.404,0.332,Away Win,Draw/ET
+Venezuela,Ecuador,0.258,0.41,0.332,Away Win,Draw/ET
+Venezuela,Uruguay,0.249,0.402,0.35,Away Win,Draw/ET
+Venezuela,Peru,0.24,0.4,0.36,Away Win,Draw/ET
+Venezuela,Paraguay,0.259,0.394,0.347,Away Win,Draw/ET
+Venezuela,Colombia,0.243,0.408,0.349,Away Win,Draw/ET
+Venezuela,Uruguay,0.234,0.404,0.362,Away Win,Draw/ET
+Venezuela,Peru,0.222,0.393,0.385,Away Win,Draw/ET
+Venezuela,Paraguay,0.232,0.355,0.414,Draw/ET,Draw/ET
+Venezuela,Argentina,0.231,0.339,0.43,Draw/ET,Draw/ET
+Venezuela,Bolivia,0.226,0.362,0.413,Draw/ET,Draw/ET
+Venezuela,Chile,0.239,0.352,0.409,Draw/ET,Draw/ET
+Venezuela,Paraguay,0.226,0.384,0.39,Draw/ET,Draw/ET
+Venezuela,Ecuador,0.226,0.376,0.399,Draw/ET,Draw/ET
+Venezuela,Brazil,0.217,0.385,0.398,Draw/ET,Draw/ET
+Venezuela,Bolivia,0.195,0.44,0.365,Away Win,Draw/ET
+Wales,Finland,0.107,0.566,0.326,Away Win,Away Win
+Wales,Azerbaijan,0.163,0.499,0.338,Away Win,Away Win
+Wales,Russia,0.256,0.405,0.339,Away Win,Draw/ET
+Wales,Russia,0.247,0.4,0.353,Away Win,Draw/ET
+Wales,Slovakia,0.243,0.397,0.359,Away Win,Draw/ET
+Wales,Cyprus,0.237,0.396,0.367,Away Win,Draw/ET
+Wales,Germany,0.263,0.375,0.362,Away Win,Draw/ET
+Wales,Slovakia,0.269,0.389,0.342,Away Win,Draw/ET
+Wales,Cyprus,0.285,0.403,0.312,Away Win,Draw/ET
+Wales,Germany,0.265,0.432,0.303,Away Win,Draw/ET
+Wales,Azerbaijan,0.25,0.462,0.287,Away Win,Draw/ET
+Wales,Russia,0.289,0.411,0.3,Away Win,Draw/ET
+Wales,Germany,0.282,0.429,0.289,Away Win,Draw/ET
+Wales,Bulgaria,0.239,0.494,0.267,Away Win,Draw/ET
+Wales,Montenegro,0.258,0.465,0.276,Away Win,Draw/ET
+Wales,Switzerland,0.244,0.448,0.308,Away Win,Draw/ET
+Wales,England,0.221,0.456,0.323,Away Win,Draw/ET
+Wales,Montenegro,0.212,0.46,0.327,Away Win,Away Win
+Wales,Switzerland,0.181,0.52,0.299,Away Win,Away Win
+Wales,England,0.186,0.504,0.31,Away Win,Away Win
+Wales,Bulgaria,0.179,0.482,0.34,Away Win,Away Win
+Wales,Belgium,0.178,0.477,0.344,Away Win,Away Win
+Wales,Scotland,0.183,0.492,0.325,Away Win,Away Win
+Wales,Serbia,0.195,0.478,0.327,Away Win,Away Win
+Wales,Croatia,0.212,0.475,0.313,Away Win,Away Win
+Wales,Croatia,0.201,0.517,0.282,Away Win,Away Win
+Wales,Serbia,0.191,0.541,0.268,Away Win,Away Win
+Wales,Scotland,0.204,0.533,0.262,Away Win,Draw/ET
+Wales,Belgium,0.213,0.513,0.273,Away Win,Draw/ET
+Wales,Belgium,0.201,0.535,0.264,Away Win,Away Win
+Wales,Israel,0.192,0.56,0.248,Away Win,Away Win
+Wales,Andorra,0.215,0.483,0.301,Away Win,Away Win
+Wales,Israel,0.298,0.337,0.365,Draw/ET,Draw/ET
+Wales,Cyprus,0.334,0.291,0.375,Draw/ET,Draw/ET
+Wales,Bosnia and Herzegovina,0.386,0.247,0.367,Home Win,Draw/ET
